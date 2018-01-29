@@ -99,6 +99,23 @@ Se nos abre un **terminal** en el directorio donde tenemos nuestro fichero test.
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-17.png)
 
+Para ejecutar nuestro programa escribimos el siguiente **comando** en la terminal:
+
+```
+python test.py
+```
+y nos aparecerá el **mensaje** que hemos escrito en el **print**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-18.png)
+
+En esta **animación** vemos el proceso:
+
+(animacion)
+
+El **escritorio** nos ha quedado con esta pinta:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-19.png)
+
 # Flujo de trabajo
 
 TODO
