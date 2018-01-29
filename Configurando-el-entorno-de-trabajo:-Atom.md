@@ -83,9 +83,13 @@ Una vez guardado, ya **no** aparece el **punto azul**:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-13.png)
 
-Para ejecutar el programa, lo haremos desde la **terminal de comandos** de Linux. Una manera fácil de dejarlo todo listo es **abrir** primero el **navegador de archivos**:
+Para ejecutar el programa, lo haremos desde la **terminal de comandos** de Linux. Una manera fácil de dejarlo todo listo es **abrir** primero el **navegador de archivos**, que se encuentra en la **barra de aplicaciones** de la izquierda
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-14.png)
 
+**Navegamos** hasta la carpeta donde hemos guardado el fichero **test.py**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-15.png)
 
 # Flujo de trabajo
 
