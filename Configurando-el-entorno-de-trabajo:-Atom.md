@@ -16,6 +16,10 @@ En la parte de la **izquierda** está la barra de acceso directo a **aplicacione
 
 **Pinchamos** con el botón izquierdo del ratón para **arrancar** el editor
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-03.png)
+
+Nos aparecerá una **ventana con fondo negro** y se abrirá el fichero que hayamos creado la última vez. Cerramos todas las pestañas para quedarnos como se muestra en la imagen. ¡Ya estamos listos para empezar!
+
 # Creando un proyecto nuevo
 
 TODO 
