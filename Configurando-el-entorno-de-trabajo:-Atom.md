@@ -10,7 +10,7 @@ Cuando entramos en nuestra **cuenta del laboratorio** y tenemos todas las ventan
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-01.png)
 
-En la parte de la derecha está la barra de acceso directo a **aplicaciones** que podemos arrancar. Entre ellas está el **editor Atom**, que es un icono verde con un dibujo de un átomo
+En la parte de la **izquierda** está la barra de acceso directo a **aplicaciones** que podemos arrancar. Entre ellas está el **editor Atom**, que es un icono verde con un dibujo de un átomo
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-02.png)
 
