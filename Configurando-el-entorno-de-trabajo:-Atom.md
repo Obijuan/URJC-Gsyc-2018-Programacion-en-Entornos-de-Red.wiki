@@ -62,10 +62,13 @@ Escribimos un programa de prueba. Simplemente haremos que se **imprima un mensaj
 print("ola k ase")
 
 ```
+En el Atom tendrá esta pinta
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-10.png)
 
+Observa lo que ocurre al escribir este programa tan simple. Por un lado tenemos **resaltado de sintáxis**: la palabra reservada **print** sale en morado, los **paréntesis** en blanco, y la **cadena** en verde. También, al abrir el **paréntesis**, automáticamente nos ha escrito el parántesis para cerrar, y al escribir las **comillas** para la cadena nos ha colocado el de cerrar comillas
 
+(animacion)
 
 # Ejecutando el programa "Hola mundo"
 
