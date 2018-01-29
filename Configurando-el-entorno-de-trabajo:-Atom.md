@@ -83,6 +83,10 @@ Una vez guardado, ya **no** aparece el **punto azul**:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-13.png)
 
+Para ejecutar el programa, lo haremos desde la **terminal de comandos** de Linux. Una manera fácil de dejarlo todo listo es **abrir** primero el **navegador de archivos**:
+
+
+
 # Flujo de trabajo
 
 TODO
