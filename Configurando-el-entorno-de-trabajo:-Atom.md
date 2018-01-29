@@ -120,7 +120,17 @@ El **escritorio** nos ha quedado con esta pinta:
 
 # Flujo de trabajo
 
-TODO
+La manera de trabajar habitual será:
+
+1. **Poner en marcha el entorno**: abrir el Atom y la terminal en el directorio de trabajo
+2. **Editar el programa**: Escribir el código de nuestro programa
+3. **Grabar el programa**: Bien con ctrl-s o bien desde File/Save
+4. **Ejecutar el programa**: Cambiar a la terminal y ejecutar el programa
+5. **Repetir**: Volver al punto 2
+
+En esta **animación** se muestra el proceso desde el punto 3: se ejecuta el programa, luego se modifica el programa añadiendo otra intstrucción print, se graba el fichero (con cntrl-s) se vuelve al terminal y se ejecuta de nuevo
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-21.gif)
 
 # Autor
 
