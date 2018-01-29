@@ -112,6 +112,8 @@ En esta **animación** vemos el proceso:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-20.gif)
 
+Sólo es necesario teclear el comando la **primera vez** que ejecutamos. Las siguientes veces pulsamos la **tecla de flecha arriba** y nos aparecerá el comando. Después apretamos la **tecla enter**
+
 El **escritorio** nos ha quedado con esta pinta:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-19.png)
