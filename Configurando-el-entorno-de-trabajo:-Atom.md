@@ -46,7 +46,7 @@ Nos vamos al menú **File/Save as**
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-07.png)
 
-Se nos abre una ventana donde escribiremos el **nombre del fichero**. Por ejemplo test.py:
+Se nos abre una ventana donde escribiremos el **nombre del fichero**. Navegamos a la carpeta donde lo queremos situar (PER en este ejemplo) y escribimos el nombre. Por ejemplo **test.py**:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-08.png)
 
