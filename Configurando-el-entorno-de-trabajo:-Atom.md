@@ -14,6 +14,8 @@ En la parte de la **izquierda** está la barra de acceso directo a **aplicacione
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-02.png)
 
+**Pinchamos** con el botón izquierdo del ratón para **arrancar** el editor
+
 # Creando un proyecto nuevo
 
 TODO 
