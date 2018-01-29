@@ -56,7 +56,16 @@ Pinchamos en **Guardar**. Nos aparecerá el nombre test.py en la pestaña superi
 
 # Escribiendo el programa "Hola mundo": test.py
 
-TODO
+Escribimos un programa de prueba. Simplemente haremos que se **imprima un mensaje** en la consola
+
+```python
+print("ola k ase")
+
+```
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-10.png)
+
+
 
 # Ejecutando el programa "Hola mundo"
 
