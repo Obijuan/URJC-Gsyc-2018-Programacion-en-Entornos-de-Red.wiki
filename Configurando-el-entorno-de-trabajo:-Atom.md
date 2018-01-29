@@ -4,6 +4,10 @@ Hasta ahora, hemos estado usando los **notebooks de Jupyter** para escribir nues
 
 En los **laboratorios de la ETSIT** utilizaremos el **sistema operativo GNU/Linux** para programar, sin embargo, el entorno Atom + Consola lo podéis usar en vuestros ordenadores con **Windows** o **Mac**
 
+# Contenido
+
+* [Arrancando Atom]()
+
 # Arrancando Atom
 
 Cuando entramos en nuestra **cuenta del laboratorio** y tenemos todas las ventanas cerradas o minimizadas veremos un **escritorio** como este
