@@ -75,7 +75,7 @@ Observa lo que ocurre al escribir este programa tan simple. Por un lado tenemos 
 
 Antes de ejecutar el programa, primero lo tenemos que **guardar**. Podemos saber que el programa no ha sido guardo porque habrá un **punto azul** al lado de su nombre en la pesta con el nombre (en nuestro caso al lado de test.py)
 
-Lo guardamos bien pulsado las **teclas ctrn-s** o bien desde el menú **File/Save**
+Lo guardamos bien pulsado las **teclas ctrl-s** o bien desde el menú **File/Save**
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-12.png)
 
