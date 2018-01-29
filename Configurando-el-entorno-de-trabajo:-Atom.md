@@ -72,7 +72,9 @@ Observa lo que ocurre al escribir este programa tan simple. Por un lado tenemos 
 
 # Ejecutando el programa "Hola mundo"
 
-TODO
+Antes de ejecutar el programa, primero lo tenemos que **guardar**. Podemos saber que el programa no ha sido guardo porque habrá un **punto azul** al lado de su nombre en la pesta con el nombre (en nuestro caso al lado de test.py)
+
+Lo guardamos bien pulsado las **teclas ctrn-s** o bien desde el menú **File/Save**
 
 # Flujo de trabajo
 
