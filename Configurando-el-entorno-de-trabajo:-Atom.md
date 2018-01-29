@@ -91,6 +91,14 @@ Para ejecutar el programa, lo haremos desde la **terminal de comandos** de Linux
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-15.png)
 
+Pinchamos con el **botón derecho** y buscamos la opción **Abrir en Terminal**:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-16.png)
+
+Se nos abre un **terminal** en el directorio donde tenemos nuestro fichero test.py:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-17.png)
+
 # Flujo de trabajo
 
 TODO
