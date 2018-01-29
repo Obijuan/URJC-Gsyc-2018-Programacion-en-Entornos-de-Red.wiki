@@ -9,6 +9,7 @@ En los **laboratorios de la ETSIT** utilizaremos el **sistema operativo GNU/Linu
 * [Arrancando Atom](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/Configurando-el-entorno-de-trabajo:-Atom#arrancando-atom)
 * [Creando un proyecto nuevo](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/Configurando-el-entorno-de-trabajo:-Atom#creando-un-proyecto-nuevo)
 * [Escribiendo el programa "hola mundo": Test.py](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/Configurando-el-entorno-de-trabajo:-Atom#escribiendo-el-programa-hola-mundo-testpy)
+* [Ejecutando el programa "Hola mundo"](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/Configurando-el-entorno-de-trabajo:-Atom#ejecutando-el-programa-hola-mundo)
 
 # Arrancando Atom
 
