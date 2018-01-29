@@ -76,6 +76,12 @@ Antes de ejecutar el programa, primero lo tenemos que **guardar**. Podemos saber
 
 Lo guardamos bien pulsado las **teclas ctrn-s** o bien desde el menú **File/Save**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-12.png)
+
+Una vez guardado, ya **no** aparece el **punto azul**:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-13.png)
+
 # Flujo de trabajo
 
 TODO
