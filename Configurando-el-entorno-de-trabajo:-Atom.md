@@ -34,10 +34,11 @@ Se nos abre una pestaña nueva con nuestro fichero en blanco, que por defecto se
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-06.png)
 
+Antes de empezar a escribir el código en Python, **grabaremos** el fichero en blanco, con un nombre, por ejemplo **test.py**. De esta forma Atom sabrá que estamos trabajando con un fichero en Python y nos **activará todos los recursos** para ello (autocompletado, plantillas, resaltado de sintáxis, etc)
 
-(animación)
+Nos vamos al menú **File/Save as**
 
-Antes de empezar a escribir el código en Python, 
+
 
 # Escribiendo el programa "Hola mundo": test.py
 
