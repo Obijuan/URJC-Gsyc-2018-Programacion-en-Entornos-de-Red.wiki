@@ -110,7 +110,7 @@ y nos aparecerá el **mensaje** que hemos escrito en el **print**
 
 En esta **animación** vemos el proceso:
 
-(animacion)
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-20.gif)
 
 El **escritorio** nos ha quedado con esta pinta:
 
