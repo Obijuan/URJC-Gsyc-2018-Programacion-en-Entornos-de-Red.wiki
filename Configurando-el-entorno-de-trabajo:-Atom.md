@@ -38,7 +38,15 @@ Antes de empezar a escribir el código en Python, **grabaremos** el fichero en b
 
 Nos vamos al menú **File/Save as**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-07.png)
 
+Se nos abre una ventana donde escribiremos el **nombre del fichero**. Por ejemplo test.py:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-08.png)
+
+Pinchamos en **Guardar**. Nos aparecerá el nombre test.py en la pestaña superior. Ya estamos listos para escribir código en python
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-09.png)
 
 # Escribiendo el programa "Hola mundo": test.py
 
