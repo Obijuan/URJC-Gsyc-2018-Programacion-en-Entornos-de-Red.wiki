@@ -22,7 +22,22 @@ Nos aparecerá una **ventana con fondo negro** y se abrirá el fichero que hayam
 
 # Creando un proyecto nuevo
 
-TODO 
+Con el Atom arrancado, movemos el ratón a la **barra superior** para que aparezca el menú del Atom (que estaba oculto). No hay que picar con el ratón, simplemente moverlo hasta arriba
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-04.png)
+
+Ahora pinchamos en la opción **File/New File**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-05.png)
+
+Se nos abre una pestaña nueva con nuestro fichero en blanco, que por defecto se llama **untitled**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L2/Atom/Pant-06.png)
+
+
+(animación)
+
+Antes de empezar a escribir el código en Python, 
 
 # Escribiendo el programa "Hola mundo": test.py
 
