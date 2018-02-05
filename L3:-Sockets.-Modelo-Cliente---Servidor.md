@@ -20,6 +20,7 @@ Esta dirección identifica a tu **conexión** a Internet actual. NO es un númer
 
 Con los ordenadores ocurre lo mismo: al estar conectados a Internet, tienen asignada una dirección IP. Vamos a **obtener la dirección IP** de tu ordenador del laboratorio. Desde Ubuntu lo obtenemos desde **Configuración del Sistema/RED**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L3/Sockets/Pant-01.gif)
 
 
 ## Puertos
