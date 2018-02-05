@@ -1,6 +1,6 @@
 # Introducción
 
-En esta práctica empezaremos a trabjar con **redes de ordenadores**, y crearemos nuestros primeros programas sencillos para **comunicarse entre ellos a través de internet**. Todavía no conocemos los conceptos fundamentales, pero empezaremos primero "haciendo", para tener una primera intuición
+En esta práctica empezaremos a trabjar con **redes de ordenadores**, y crearemos nuestros primeros programas sencillos para **conectarse entre ellos a través de internet**. Todavía no conocemos los conceptos fundamentales, pero empezaremos primero "haciendo", para tener una primera intuición
 
 # Internet
 
