@@ -26,6 +26,14 @@ También lo podemos hacer desde la **línea de comandos** (a.k.a *modo hacker*) 
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L3/Sockets/Pant-02.gif)
 
+## Ping: ¿Hola? ¿Hay alguien ahí?
+
+Una vez que **conocemos la dirección IP** de una máquina, podemos empezar a experimentar. Una de las cosas que se puede hacer es preguntar a esa máquina si está funcionando. Una especie de llamada del tipo: **¿Hola? ¿Hay alguien en casa?**
+
+Se hace ejecutando el comando **Ping** desde la línea de comandos, seguido de la **dirección IP** a la que se quiere preguntar
+
+
+
 
 ## Puertos
 
