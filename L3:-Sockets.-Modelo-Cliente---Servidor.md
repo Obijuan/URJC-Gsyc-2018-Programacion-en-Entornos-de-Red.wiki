@@ -18,6 +18,10 @@ Esta dirección identifica a tu **conexión** a Internet actual. NO es un númer
 
 * **Ejercicio 2**: Cuando llegues a tu casa, o a otro sitio que no sea la Universidad, conéctate a la wifi y apunta la dirección IP. Compáralas
 
+Con los ordenadores ocurre lo mismo: al estar conectados a Internet, tienen asignada una dirección IP. Vamos a **obtener la dirección IP** de tu ordenador del laboratorio. Desde Ubuntu lo obtenemos desde **Configuración del Sistema/RED**
+
+
+
 ## Puertos
 
 # Modelo Cliente - Servidor
