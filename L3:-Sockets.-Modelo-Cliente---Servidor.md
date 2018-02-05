@@ -99,3 +99,36 @@ Como cualquier otro "Objeto", los *sockets* hay que **crearlos** inicialmente, d
 
 ## Mi primer cliente
 
+Vamos a crear un **primer cliente**, que simplemente se conecte a un servidor, y no haga nada más
+
+```python
+import socket
+
+# Primero creamos el socket
+# Siempre utilizaremos esos parámetros:
+#  tipo de socket: AF_INET y SOCK_STREAM
+s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# Obtener informacion sobre el socket creado
+print()
+print("Socket creado:")
+print(s)
+```
+
+Crear un fichero nuevo con este código y llamarlo **cliente1.py**. Ejecutarlo con el siguiente comando:
+
+```
+python3 cliente1.py
+```
+
+Simplemente se nos escribirá en pantalla la información de este socket:
+
+```
+Socket creado:
+<socket.socket fd=3, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('0.0.0.0', 0)>
+```
+
+El único campo que nos interesa es **laddr** (local address), que contiene la **dirección IP** de nuestra máquina y el puerto a través del que realizar la conexión. Como lo acabamos de crear, tanto su **IP** como el **puerto** están a **0**
+
+
+
