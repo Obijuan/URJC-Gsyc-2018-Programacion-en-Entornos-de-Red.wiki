@@ -14,6 +14,10 @@ Las **direcciones IP** identifican la **conexión** de un dispositivo (móvil, o
 
 * **Ejercicio 1**: Averigua **la dirección IP de tu móvil** y apúntala. Búscalo en los ajustes de la wifi
 
+Esta dirección identifica a tu **conexión** a Internet actual. NO es un número fijo. Cuando te conectes a Internet desde otra wifi diferente, se te asignará otra **dirección IP diferente**
+
+* **Ejercicio 2**: Cuando llegues a tu casa, o a otro sitio que no sea la Universidad, conéctate a la wifi y apunta la dirección IP. Compáralas
+
 ## Puertos
 
 # Modelo Cliente - Servidor
