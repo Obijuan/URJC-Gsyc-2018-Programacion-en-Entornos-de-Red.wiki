@@ -134,7 +134,7 @@ Socket creado:
 
 El único campo que nos interesa es **laddr** (local address), que contiene la **dirección IP** de nuestra máquina y el puerto a través del que realizar la conexión. Como lo acabamos de crear, tanto su **IP** como el **puerto** están a **0**
 
-### Estableder la conexión el programa remoto
+### Estableciendo la conexión con el programa remoto
 
 Una vez que tenemos el socket creado, nos conectamos a otro proceso en otra máquina. Elegiremos el **servidor www.urjc.es** y el **puerto 80** (Servidor web)
 
