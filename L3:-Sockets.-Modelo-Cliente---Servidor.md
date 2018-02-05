@@ -61,6 +61,12 @@ El ping se utiliza para saber si hay acceso a una máquina (puede estar caida) y
 
 * **Ejercicio 5**: Haz ping a tu teléfono móvil. ¿Funciona? ¿Qué retardos hay?
 
+## Nombres de Dominio
+
+Cuando usamos internet, no tenemos que conocer las IP de las máquinas. Nos basta con conocer el **nombre de dominio** de la máquina. El [servicio DNS](https://es.wikipedia.org/wiki/Sistema_de_nombres_de_dominio), es un directorio donde están asociados los **nombres de las máquinas** con sus **direcciones de IP**. De esta forma, cuando nos conectamos a una web, introducimos el nombre. Por ejemplo www.urjc.es
+
+
+
 
 ## Puertos
 
