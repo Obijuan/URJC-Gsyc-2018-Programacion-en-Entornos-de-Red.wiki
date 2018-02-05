@@ -22,6 +22,9 @@ Con los ordenadores ocurre lo mismo: al estar conectados a Internet, tienen asig
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L3/Sockets/Pant-01.gif)
 
+También lo podemos hacer desde la **línea de comandos** (a.k.a modo hacker) usando el comando **ifconfig**
+
+
 
 ## Puertos
 
