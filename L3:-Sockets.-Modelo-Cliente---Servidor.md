@@ -101,6 +101,10 @@ Como cualquier otro "Objeto", los *sockets* hay que **crearlos** inicialmente, d
 
 Vamos a crear un **primer cliente**, que simplemente se conecte a un servidor, y no haga nada más
 
+### Creando el socket
+
+Lo primero es **crear el socket**
+
 ```python
 import socket
 
@@ -115,7 +119,7 @@ print("Socket creado:")
 print(s)
 ```
 
-Crear un fichero nuevo con este código y llamarlo **cliente1.py**. Ejecutarlo con el siguiente comando:
+* **Ejercico 11**: Crear un fichero nuevo con este código y llamarlo **cliente1.py**. Ejecutarlo con el siguiente comando:
 
 ```
 python3 cliente1.py
@@ -130,5 +134,53 @@ Socket creado:
 
 El único campo que nos interesa es **laddr** (local address), que contiene la **dirección IP** de nuestra máquina y el puerto a través del que realizar la conexión. Como lo acabamos de crear, tanto su **IP** como el **puerto** están a **0**
 
+### Estableder la conexión el programa remoto
 
+Una vez que tenemos el socket creado, nos conectamos a otro proceso en otra máquina. Elegiremos el **servidor www.urjc.es** y el **puerto 80** (Servidor web)
+
+El programa completo es este
+
+```python
+import socket
+
+# Primero creamos el socket
+# Siempre utilizaremos esos parámetros:
+#  tipo de socket: AF_INET y SOCK_STREAM
+s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# Obtener informacion sobre el socket creado
+print()
+print("Socket creado:")
+print(s)
+
+
+# Ahora nos conectamos al servidor web de la universidad
+# que se encuentra en el puerto 80
+# Podemos usar tanto el nombre de dominio como su IP
+s.connect(("www.urjc.es", 80))
+
+# Imprimimos de nuevo el Socket para ver como ha cambiado
+print()
+print("Conexión establecida. Socket: ")
+print(s)
+```
+* **Ejercicio 12**: Guardar en el código anterior en el fichero **cliente-2.py** y lo ejecutarlo
+
+```
+python3 cliente-2.py
+```
+
+La **nueva información** que obtenemos es:
+
+```
+Conexión establecida. Socket: 
+<socket.socket fd=3, family=AddressFamily.AF_INET, type=SocketKind.SOCK_STREAM, proto=0, laddr=('212.128.254.130', 43324), raddr=('212.128.240.50', 80)>
+```
+
+Nos fijamos en los campos **laddr** y **raddr**:
+
+* **laddr* (Local address): Comprobar si esa IP es la de tu máquina
+* **raddr**: (remote address): Comprobar si esa IP es la de la URJC
+
+Una vez que se ha establecido la conexión, el socket es un objeto que contiene toda la información necesaria para poder comunicarse el proceso cliente con el servidor. Ambos programas se identifican mediante las IPs de sus máquinas y el número de puerto asignado
 
