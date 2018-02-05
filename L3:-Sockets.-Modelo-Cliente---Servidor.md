@@ -83,11 +83,13 @@ El **servicio web** utiliza el **puerto 80**. Esto significa que el programa que
 
 Desde el **navegador** podemos acceder a otros puertos, para comunicarnos con los procesos que escuchan en ellos. La forma de hacerlo es **añadir el puerto** al final de la IP, separado por el carácter "**:**". Por ejemplo: **216.58.211.228:80**
 
+* **Ejercicio 9**: Conectarse a la web de la URJC utilizando la notación IP:80 desde el navegador. ¿Funciona?
 
-
-
+* **Ejercicio 10**: Conéctate al puerto 81 de la IP de la URJC usando el navegador. ¿Funciona? ¿Qué crees que está pasando?
 
 # Modelo Cliente - Servidor
+
+Un modelo muy usado en la comunicación de dos máquinas en internet es el de **Cliente** - **Servidor**. Es el usado, por ejemplo, en la **web**. El cliente es un programa que hace **peticiones** a otro ordenador, que se denomina **servidor**. En el caso de la web, el cliente es el navegador, que le pide las páginas web, con su contenido (imágenes, sonido...) al servidor.  El servidor no hace nada por sí solo. Se queda esperando a que llegue un cliente con una petición para atenderle
 
 # Mi primer cliente
 
