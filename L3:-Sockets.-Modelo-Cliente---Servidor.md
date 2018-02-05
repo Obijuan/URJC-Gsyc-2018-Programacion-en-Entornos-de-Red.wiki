@@ -10,6 +10,7 @@
   * [Sockets](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L3:-Sockets.-Modelo-Cliente---Servidor#sockets)
   * [Mi primer cliente](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L3:-Sockets.-Modelo-Cliente---Servidor#mi-primer-cliente)
     * [Creando el socket](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L3:-Sockets.-Modelo-Cliente---Servidor#creando-el-socket)
+    * [Conexión con el programa remoto](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L3:-Sockets.-Modelo-Cliente---Servidor#estableciendo-la-conexi%C3%B3n-con-el-programa-remoto)
 
 # Introducción
 
