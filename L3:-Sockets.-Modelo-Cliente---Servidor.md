@@ -12,7 +12,7 @@ Las **direcciones IP** identifican la **conexión** de un dispositivo (móvil, o
 
 ¿Tienes ahora mismo tu móvil conectado por wifi y puedes navegar? Entonces tu móvil **tiene asignada un dirección IP**
 
-* **Ejercicio 1**: Averigua la dirección IP de tu móvil y apúntala. Búscalo en los ajustes de la wifi
+* **Ejercicio 1**: Averigua **la dirección IP de tu móvil** y apúntala. Búscalo en los ajustes de la wifi
 
 ## Puertos
 
