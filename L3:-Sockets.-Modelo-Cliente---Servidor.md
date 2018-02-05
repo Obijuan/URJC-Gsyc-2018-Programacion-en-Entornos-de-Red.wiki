@@ -30,7 +30,14 @@ También lo podemos hacer desde la **línea de comandos** (a.k.a *modo hacker*) 
 
 Una vez que **conocemos la dirección IP** de una máquina, podemos empezar a experimentar. Una de las cosas que se puede hacer es preguntar a esa máquina si está funcionando. Una especie de llamada del tipo: **¿Hola? ¿Hay alguien en casa?**
 
-Se hace ejecutando el comando **Ping** desde la línea de comandos, seguido de la **dirección IP** a la que se quiere preguntar
+Se hace ejecutando el comando **Ping** desde la línea de comandos, seguido de la **dirección IP** a la que se quiere preguntar. Por ejemplo:
+
+```
+ping 212.128.254.129
+```
+
+En esta **animación** lo vemos en acción
+
 
 
 
