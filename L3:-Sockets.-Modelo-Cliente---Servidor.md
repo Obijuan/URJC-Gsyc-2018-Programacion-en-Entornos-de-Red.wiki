@@ -38,6 +38,8 @@ ping 212.128.254.129
 
 En esta **animación** lo vemos en acción
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L3/Sockets/Pant-03.gif)
+
 
 
 
