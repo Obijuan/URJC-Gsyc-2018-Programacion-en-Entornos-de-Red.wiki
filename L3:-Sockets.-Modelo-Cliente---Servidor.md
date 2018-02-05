@@ -184,3 +184,5 @@ Nos fijamos en los campos **laddr** y **raddr**:
 
 Una vez que se ha establecido la conexión, el socket es un objeto que contiene toda la información necesaria para poder comunicarse el proceso cliente con el servidor. Ambos programas se identifican mediante las IPs de sus máquinas y el número de puerto asignado
 
+* **Ejercicio 13**: Modificar el programa para conectarse con el servidor que hay en la urjc en el puerto 81 ¿Qué sucede? ¿Qué está pasando?
+
