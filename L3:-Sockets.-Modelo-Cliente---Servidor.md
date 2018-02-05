@@ -1,6 +1,6 @@
 # Introducción
 
-TODO
+En esta práctica empezaremos a trabjar con **redes de ordenadores**, y crearemos nuestros primeros programas sencillos para **comunicarse entre ellos a través de internet**. Todavía no conocemos los conceptos fundamentales, pero empezaremos primero "haciendo", para tener una primera intuición
 
 # Internet
 
@@ -92,6 +92,10 @@ Desde el **navegador** podemos acceder a otros puertos, para comunicarnos con lo
 Un modelo muy usado en la comunicación de dos máquinas en internet es el de **Cliente** - **Servidor**. Es el usado, por ejemplo, en la **web**. El cliente es un programa que hace **peticiones** a otro ordenador, que se denomina **servidor**. En el caso de la web, el cliente es el navegador, que le pide las páginas web, con su contenido (imágenes, sonido...) al servidor.  El servidor no hace nada por sí solo. Se queda esperando a que llegue un cliente con una petición para atenderle
 
 ## Sockets
+
+La comunicación entre dos programas que están en diferentes máquinas de la red (aunque también pueden estar en la misma), se realiza mediante la utilización de [Sockets](https://es.wikipedia.org/wiki/Socket_de_Internet). Son objetos abstracts que implementan toda la funcionalidad para realizar la **comunicación** entre un **cliente** y un **servidor**
+
+Como cualquier otro "Objeto", los *sockets* hay que **crearlos** inicialmente, dándole unos **parámetros de configuración**. Luego utilizaremos sus **métodos** para conectarse a otra aplicación a partir de su **IP** y **puerto**
 
 ## Mi primer cliente
 
