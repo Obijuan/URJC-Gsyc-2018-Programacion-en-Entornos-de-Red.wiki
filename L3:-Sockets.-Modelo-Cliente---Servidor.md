@@ -91,5 +91,7 @@ Desde el **navegador** podemos acceder a otros puertos, para comunicarnos con lo
 
 Un modelo muy usado en la comunicación de dos máquinas en internet es el de **Cliente** - **Servidor**. Es el usado, por ejemplo, en la **web**. El cliente es un programa que hace **peticiones** a otro ordenador, que se denomina **servidor**. En el caso de la web, el cliente es el navegador, que le pide las páginas web, con su contenido (imágenes, sonido...) al servidor.  El servidor no hace nada por sí solo. Se queda esperando a que llegue un cliente con una petición para atenderle
 
-# Mi primer cliente
+## Sockets
+
+## Mi primer cliente
 
