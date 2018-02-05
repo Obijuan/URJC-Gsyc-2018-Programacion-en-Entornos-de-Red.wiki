@@ -188,7 +188,7 @@ Una vez que se ha establecido la conexión, el socket es un objeto que contiene 
 
 ## Programa servidor
 
-En uno de los ordenadores lanzamos un programa servidor en python. Lo único que hace es contar el número de conexiones y sacar por pantalla la información del cliente conectado
+En uno de los ordenadores lanzamos un programa **servidor en python**. Lo único que hace es contar el número de conexiones y sacar por pantalla la información del **cliente conectado**. Luego cierra la conexión y se queda esperando al siguiente cliente
 
 ```python
 import socket
@@ -233,3 +233,14 @@ except socket.error:
     print("Problemas using port %i. Do you have permission?" % PORT)
 
 ```
+
+Lo **lanzamos** con este comando:
+
+```
+python3 server1.py
+```
+
+* **Ejercicio 14**: Este servidor se lanzará en uno de los ordenadores del laboratorio (el del profesor). Modificar el cliente y conectarse al servidor. Comprobar que la dirección IP y puerto que recibe el servidor es la de tu máquina 
+
+* **Ejercicio 15**: Grabar el código anterior en el fichero **server1.py** y ejecutarlo. Habla con el compañero de al lado para que tu cliente se comunique con su servidor, y vice-versa
+
