@@ -69,11 +69,23 @@ Con el comando **ping** también podemos usar los **nombres de dominio**. Esto n
 
 * **Ejercicio 6**: Haz ping a **www.urjc.es** y obtén su dirección IP
 
-* **Ejercico 7**: Haz ping a esa dirección IP, para comprobar que funciona
+* **Ejercico 7**: Haz ping a esa dirección IP, para comprobar si funciona
 
 * **Ejercicio 8**: Abre un navegador web, y conéctate a la web de la urjc introduciendo su dirección IP, en vez de su nombre de dominio. ¿Funciona?
 
 ## Puertos
+
+Dentro de cada ordenador hay muchos **programas ejecutándose a la vez**, cada uno haciendo una cosa diferente (Se denominan procesos). Para comunicarnos con ellos, no basta sólo la **dirección IP** de la máquina, sino tambien un número que **identifique** la conexión con esa aplicación: Se denomina **puerto**
+
+De esta forma, para **establecer comunicación** con un programa que se ejecuta en **otra máquina**, necesitamos disponer de esta información: **Dirección IP** y **Puerto**
+
+El **servicio web** utiliza el **puerto 80**. Esto significa que el programa que se encarga de enviarnos las páginas que solicitamos se encuentra en el puerto 80, y para comunicarnos con él, tendremos que usar el par **(IP, 80)**
+
+Desde el **navegador** podemos acceder a otros puertos, para comunicarnos con los procesos que escuchan en ellos. La forma de hacerlo es **añadir el puerto** al final de la IP, separado por el carácter "**:**". Por ejemplo: **216.58.211.228:80**
+
+
+
+
 
 # Modelo Cliente - Servidor
 
