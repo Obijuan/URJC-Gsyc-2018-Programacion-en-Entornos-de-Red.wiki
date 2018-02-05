@@ -40,8 +40,26 @@ En esta **animación** lo vemos en acción
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L3/Sockets/Pant-03.gif)
 
+Para **terminar** de hacer ping pulsamos las teclas **Ctrl-C**
 
+Cada línea que aparece es un mensaje que se ha enviado a la máquina con esa dirección IP, en el que aparece al final el **tiempo en milisegundos** que ha tardado en responder
 
+```
+obijuan@alpha02:~$ ping 212.128.254.129
+PING 212.128.254.129 (212.128.254.129) 56(84) bytes of data.
+64 bytes from 212.128.254.129: icmp_seq=1 ttl=64 time=0.721 ms
+64 bytes from 212.128.254.129: icmp_seq=2 ttl=64 time=0.503 ms
+64 bytes from 212.128.254.129: icmp_seq=3 ttl=64 time=0.670 ms
+```
+En responder al primer mensaje ha tardado **0.721ms**, en responder al segundo **0.503** y en responder al tercero **0.670ms**
+
+El ping se utiliza para saber si hay acceso a una máquina (puede estar caida) y para evaluar el retardo que hay a esa máquina
+
+* **Ejercicio 3**: Haz ping desde tu máquina a tu propia máquina (usando la dirección IP de tu máquina). ¿Funciona?
+
+* **Ejercicio 4**: Pídele a tu compañero de al lado la dirección IP de su ordenador, y hazle un ping. ¿Qué retardo obtienes? Compáralo con los retardos del ejercicio 3
+
+* **Ejercicio 5**: Haz ping a tu teléfono móvil. ¿Funciona? ¿Qué retardos hay?
 
 
 ## Puertos
