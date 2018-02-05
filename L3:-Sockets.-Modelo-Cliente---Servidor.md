@@ -69,8 +69,9 @@ Con el comando **ping** también podemos usar los **nombres de dominio**. Esto n
 
 * **Ejercicio 6**: Haz ping a **www.urjc.es** y obtén su dirección IP
 
+* **Ejercico 7**: Haz ping a esa dirección IP, para comprobar que funciona
 
-
+* **Ejercicio 8**: Abre un navegador web, y conéctate a la web de la urjc introduciendo su dirección IP, en vez de su nombre de dominio. ¿Funciona?
 
 ## Puertos
 
