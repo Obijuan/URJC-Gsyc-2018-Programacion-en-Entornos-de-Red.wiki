@@ -4,4 +4,4 @@
 
 [L2: Configurando Atom](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/Configurando-el-entorno-de-trabajo:-Atom)
 
-[L3: Sockets. Modelo Cliente Servidor](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L3:-Sockets.-Modelo-Cliente---Servidor)
+[L3: Sockets. Modelo Cliente-Servidor](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L3:-Sockets.-Modelo-Cliente---Servidor)
