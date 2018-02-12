@@ -194,7 +194,7 @@ Conexión establecida. Socket:
 
 Nos fijamos en los campos **laddr** y **raddr**:
 
-* **laddr* (Local address): Comprobar si esa IP es la de tu máquina
+* **laddr** (Local address): Comprobar si esa IP es la de tu máquina
 * **raddr**: (remote address): Comprobar si esa IP es la de la URJC
 
 Una vez que se ha establecido la conexión, el socket es un objeto que contiene toda la información necesaria para poder comunicarse el proceso cliente con el servidor. Ambos programas se identifican mediante las IPs de sus máquinas y el número de puerto asignado
