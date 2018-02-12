@@ -251,7 +251,7 @@ except socket.error:
 
 ```
 
-Lo **lanzamos** con este comando:
+Lo **lanzamos** en el **ordenador del profesor** con este comando:
 
 ```
 python3 server1.py
