@@ -288,7 +288,7 @@ except OSError:
 
 print("Read from the server", s.recv(2048).decode("utf-8"))
 ```
-* **Ejercicio 17**: Grábalo en el fichero **client_cocket_data.py** y ejecútalo. ¿Qué ocurre?
+* **Ejercicio 17**: Grábalo en el fichero **client_socket_data.py** y ejecútalo. ¿Qué ocurre?
 
 Lazamos el servidor en el ordenador del profesor. El código es este:
 
