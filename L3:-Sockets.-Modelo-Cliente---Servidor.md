@@ -108,7 +108,7 @@ Un modelo muy usado en la comunicación de dos máquinas en internet es el de **
 
 ## Sockets
 
-La comunicación entre dos programas que están en diferentes máquinas de la red (aunque también pueden estar en la misma), se realiza mediante la utilización de [Sockets](https://es.wikipedia.org/wiki/Socket_de_Internet). Son objetos abstracts que implementan toda la funcionalidad para realizar la **comunicación** entre un **cliente** y un **servidor**
+La comunicación entre dos programas que están en diferentes máquinas de la red (aunque también pueden estar en la misma), se realiza mediante la utilización de [Sockets](https://es.wikipedia.org/wiki/Socket_de_Internet). Son objetos abstractos que implementan toda la funcionalidad para realizar la **comunicación** entre un **cliente** y un **servidor**
 
 Como cualquier otro "Objeto", los *sockets* hay que **crearlos** inicialmente, dándole unos **parámetros de configuración**. Luego utilizaremos sus **métodos** para conectarse a otra aplicación a partir de su **IP** y **puerto**
 
