@@ -256,7 +256,9 @@ Lo **lanzamos** con este comando:
 python3 server1.py
 ```
 
-* **Ejercicio 14**: Este servidor se lanzará en uno de los ordenadores del laboratorio (el del profesor). Modifica el cliente y conéctate al servidor. Comprobar que la dirección IP y puerto que recibe el servidor es la de tu máquina (lo verás en el proyector)
+* **Ejercicio 14**: Este servidor se lanzará en uno de los ordenadores del laboratorio (el del profesor). Abre un navegador y conéctate a esa dirección y ese puerto. ¿Qué sucede en el servidor? ¿Qué sucede en tu navegador?
 
-* **Ejercicio 15**: Grabar el código anterior en el fichero **server1.py** y ejecutarlo. Habla con el compañero de al lado para que tu cliente se comunique con su servidor, y vice-versa
+* **Ejercicio 15**: Modifica el cliente para conectarse con el servidor. Ejecútalo y comprueba que aparece tu IP en el proyector
+
+* **Ejercicio 16**: Grabar el código del servidor en el fichero **server1.py**. Configura tu dirección IP y ejecutarlo. Habla con el compañero de al lado para que tu cliente se comunique con tu servidor, y vice-versa
 
