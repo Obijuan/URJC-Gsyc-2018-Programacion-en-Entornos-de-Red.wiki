@@ -347,6 +347,6 @@ except socket.error:
 
 * **Ejercicio 21**: Habla con un compañero para conectarte a su servidor con tu cliente, y vice-versa
 
-
+* **Ejercicio 22**: Haz un programa servidor que envíe un mensaje de bienvenida a todos los que se conectan. Llevar la cuenta interna del número de conexiones recibidas e indicárselo en el mensaje al usuario. Elegir un número sorpresa N (calculado aleatoriamente al arrancar el servidor, entre 0 y 20). El cliente cuya conexión haga la número N, recibirá un mensaje de bienvenida diferente  
 
 
