@@ -209,6 +209,7 @@ En uno de los ordenadores lanzamos un programa **servidor en python**. Lo único
 import socket
 
 PORT = 8080
+IP = "10.1.152.65"
 MAX_OPEN_REQUESTS = 2
 
 # Numero de conexiones establecidas, para llevar la cuenta
@@ -219,12 +220,11 @@ n = 0
 serversocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
 # Obtener el nombre del servidor, del sistema
-hostname = socket.gethostname()
+# hostname = socket.gethostname()
 
 try:
-
     # Asociar el socket a este servidor y el puerto elegido
-    serversocket.bind((hostname, PORT))
+    serversocket.bind((IP, PORT))
 
     # Configurar el socket: modo servidor
     serversocket.listen(MAX_OPEN_REQUESTS)
@@ -233,10 +233,10 @@ try:
 
         # Esperar conexiones
         print()
-        print ("Esperando Conexiones en {} {}".format(hostname, PORT))
+        print("Esperando Conexiones en {} {}".format(IP, PORT))
         (clientsocket, address) = serversocket.accept()
 
-        ## Se ha recibido una conexión de un cliente
+        # Se ha recibido una conexión de un cliente
         # Incrementar el numero de conexiones y mostrar informacion
         # sobre la conexion recibida
         n += 1
@@ -246,6 +246,7 @@ try:
 
 except socket.error:
     print("Problemas using port %i. Do you have permission?" % PORT)
+
 
 ```
 
