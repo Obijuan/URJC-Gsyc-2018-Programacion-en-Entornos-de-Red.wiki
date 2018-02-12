@@ -339,6 +339,14 @@ except socket.error:
 
 ```
 
-* **Ejercicio 18**: Modifica el cliente para que se pueda conectar a este servidor. Ejecútalo. ¿Qué ocurre? Comprueba que se ha establecido la conexión
+* **Ejercicio 18**: Modifica el cliente para que se pueda conectar a este servidor. Ejecútalo. ¿Qué ocurre?
+
+* **Ejercicio 19**: Estudia el código para ver cómo recibe el cliente los datos que le envía el servidor
+
+* **Ejercicio 20**: Modifica el servidor para que envíe un mensaje indicando el precio en dólares (además de en euros y la moneda china). Ejecuta tanto el cliente como el servidor en tu propia máquina para comprobar que funciona. Estudia el código del servidor para entenderlo bien 
+
+* **Ejercicio 21**: Habla con un compañero para conectarte a su servidor con tu cliente, y vice-versa
+
+
 
 
