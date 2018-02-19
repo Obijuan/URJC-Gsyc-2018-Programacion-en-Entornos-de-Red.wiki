@@ -61,7 +61,7 @@ El cliente ha recibido el **fichero html** con la página web. Se lo muestra al 
 
 ## Protocolo HTTP
 
-Este intercambio entre cliente y servidor se realiza mediante el **protocolo HTTP**. En este protocolo se especifica el **formato de los mensajes** y todos los detalles para que la comunicación se realice correctamente. El protocolo permite que tanto cliente como servidor hablen "el mismo idioma" y se puedan entender. Lo veremos en más detalle más adelante
+Este intercambio entre cliente y servidor se realiza mediante el [protocolo HTTP](https://es.wikipedia.org/wiki/Protocolo_de_transferencia_de_hipertexto). En este protocolo se especifica el **formato de los mensajes** y todos los detalles para que la comunicación se realice correctamente. El protocolo permite que tanto cliente como servidor hablen "el mismo idioma" y se puedan entender. Lo veremos en más detalle más adelante
 
 ## Ejercicios
 
