@@ -14,6 +14,8 @@
   * [Ejercicio 6: Estudia el código](#ejercicio-6-estudia-el-c%C3%B3digo)
   * [Ejercicio 7: Modifica el texto y el color de la página web del servidor](#ejercicio-7-modifica-el-texto-y-el-color-de-la-p%C3%A1gina-web-del-servidor)
   * [Ejercicio 8: Lanza los dos servidores a la vez (server1.py y server2.py)](#ejercicio-8-lanza-los-dos-servidores-server1py-y-server2py)
+  * [Ejercicio 9: Conéctate a los servidores web de los compañeros de tu fila
+](#ejercicio-9-con%C3%A9ctate-a-los-servidores-web-de-los-compa%C3%B1eros-de-tu-fila)
    
 
 # Introducción
