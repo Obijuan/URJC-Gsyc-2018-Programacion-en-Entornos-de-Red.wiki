@@ -32,7 +32,11 @@ El cliente toma la iniciativa (siempre) y envía un **mensaje de solicitud**, pa
 
 ## Paso 3: El servidor web lee la página web del disco
 
+El servidor recibe la **solicitud** y accede a su **disco** para leer la **página html** desde un **archivo**. Si se solicita una página que no está disponible, se devolverá un mensaje de error 
 
+![Figura: Paso 3](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets-web-3.svg?sanitize=true)
+
+## Paso 4: El servidor envía un mensaje de respuesta
 
 # Mi primer servidor web
 
