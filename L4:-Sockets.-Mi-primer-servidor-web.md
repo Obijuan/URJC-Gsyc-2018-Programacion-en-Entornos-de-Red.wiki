@@ -276,13 +276,50 @@ La información puesta entre las etiquetas **\<head>** es la **cabeza**. No cont
 * Una de las cosas que debes aprender es a crear enlaces a otras páginas. En este ejemplo verás cómo añadir un enlace a la página de la URJC. Pruébalo y modifícalo para enlazar a otras webs
 
 ```html
-<a href="http://www.urjc.es">Enlace al otro servidor</a>
+<a href="http://www.urjc.es">Enlace a la URJC</a>
 ```
 
 # Sirviendo ficheros HTML
 
+En el **servidor web verde** que hemos hecho, el contenido en html lo hemos creado desde el propio programa en python. Lo normal es que las páginas web se encuentren en **ficheros HTML** guardados en disco. Nuestro objetivo será modificar el servidor anterior para que se lea el fichero, y su contenido se envíe a los clientes
+
+## Ejercicio 12: Servidor web con lectura de fichero html del disco
+
+* Modifica el servidor web de ejemplo para que el contenido lo lea de un **fichero html**
+* Junto a los parámetros de configuración del servidor (IP, PUERTO, etc...) crea una nueva variable llamada por ejemplo **FILE_HTML** con el nombre del fichero .html a leer
+
+## Ejercicio 13: Dos servidores web simultaneos
+
+* Crea dos servidores web, llamados **server_f1.py** y **server_f2.py**. Cada uno devolverá el contenido de las páginas web almacenadas en los ficheros **f1.html** y **f2.html** respectivamente. Hacer que cada página tenga **un color de fondo diferente**, para que se distingan bien
+* Lanza los dos servidores y conéctate a ellos a través del navegador para comprobar que funcionan
+* Una vez que los tienes funcionando, NO los pares
+* Comprueba que si se cambia el contenido de los ficheros f1 y f2 (con los servidores lanzados), los clientes recibirán las nuevas páginas web (sin necesidad de tener que lanzarlos)
+
 # Hyperenlaces de un servidor a otro
 
-* Ejerccio: dos servidores, enlazados de uno a otro por hiperlinks
-* Ejercicio: Crear un índice con los servidores de todos los compañeros de tu fila
-* Ejercicio: Elegid un representante
+Ahora que ya tenemos nuestros servidores listos y funcionando. Vamos a jugar con ellos.
+
+## Ejerciio 14: Crea enlaces entre los dos servidores
+
+* Modifica la página **f1.html** para incluir un **enlace** hacia el servidor_f2. Y vice-versa. Modifica **f2.html** para añadir otro enlace que te permita volver al servidor_f1
+* Conéctate al servidor f1 desde el navegador y accede a f2 a través del enlace
+
+## Ejercicio 15: Página con enlaces a los servidores de toda la fila
+
+* Pide a tus compañeros de fila sus direcciones IP y el puerto del servidor f1
+* Añade en f1.html los enlaces a TODOS los servidores f1 de tu file (y como desde ellos han creado enlaces a f2, tú también tendrás acceso)
+* Como resultado, todos los de cada fila tendréis una página con enlace a las máquinas de todas vuestras filas
+
+## Ejercicio 16: Página con enlaces a los servidores de las filas delanteras y traseras
+
+* Pide la dirección IP y puerto del servidor f1 a un compañero de la fila de delante y de detrás
+* Añade los enlaces a tu página f1.html
+* Ahora tendrás acceso a todas las máquinas de tu bloque. Comprueba que puedes navegar por todas ellas
+
+## Ejercicio 17: Páginas con enlaces entre bloques
+
+* Finalmente, añadir enlaces desde cada fila hacia la fila corerspondiente del bloque contrario
+* Ahora deberíamos poder navegador por todas las máquinas del laboratorio
+* Hemos creado una mini **world wide web** con las máquinas del laboratorio :-)
+
+
