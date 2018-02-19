@@ -10,9 +10,12 @@ En estas prácticas seguiremos **practicando con los sockets**. Pondremos en mar
 
 La **web** sigue el **modelo cliente-servidor**. En internet hay unas máquinas, los **servidores web**, cuya misión es enviar las **páginas web** a los clientes que se conecten. Estos clientes son habitualmente nuestros **navegadores**
 
-(Dibujo svg con cliente (navegador) y servidor web)
+El **esquema original** es este:
 
-El proceso es el siguiente...
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets-web-0.svg?sanitizer=true)
+
+Partimos de una máquina donde se ha arrancado el cliente (un **navegador**, por ejemplo Firefox). Tenemos otra máquina donde se ejecuta el **servidor web**, tiene almacenadas las pginas web (ficheros HTML) en el disco. Este servidor tiene un socket por donde escucha las peticiones que le llegan de los clientes
+
 
 
 
