@@ -2,7 +2,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [La web](#la-web)
-
+  * [Paso 1: Establecimiento de la conexión](#paso-1-establecimiento-de-la-conexi%C3%B3n)
 
 # Introducción
 
