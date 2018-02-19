@@ -11,6 +11,7 @@
   * [Ejercicios](#ejercicios)
 * [Mi primer servidor web](#mi-primer-servidor-web)
   * [Ejercicio 5: Probando el servidor "Verde"](#ejercicio-5-probando-el-servidor-verde)
+  * [Ejercicio 6: Estudia el código](#ejercicio-6-estudia-el-c%C3%B3digo)
 
 # Introducción
 
