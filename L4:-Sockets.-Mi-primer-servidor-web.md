@@ -19,6 +19,7 @@
  * [Páginas HTML](#p%C3%A1ginas-html) 
 * [Sirviendo ficheros HTML](#sirviendo-ficheros-html) 
   * [Ejercicio 10: Crea tu primera página web](#ejercicio-10-crea-tu-primera-p%C3%A1gina-web)
+  * [Ejercicio 11: Modifica la página web](#ejercicio-11-modifica-la-p%C3%A1gina-web)
 * [Creando nuestra pequeña world wide web](#hyperenlaces-de-un-servidor-a-otro)
 
 # Introducción
