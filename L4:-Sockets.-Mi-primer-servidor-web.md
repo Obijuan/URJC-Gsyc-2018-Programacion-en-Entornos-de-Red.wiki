@@ -58,7 +58,7 @@ El cliente ha recibido el **fichero html** con la página web. Se lo muestra al 
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets-web-5.svg?sanitize=true)
 
-# Ejercicios
+## Ejercicios
 
 * **Ejercicio 1**: Conectarse al ordenador del profesor a través del navegador. Introducir la dirección IP directamente en el navegador ¿Qué sucede?
 
