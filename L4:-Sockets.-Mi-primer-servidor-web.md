@@ -7,6 +7,7 @@
   * [Paso 3: El servidor web lee la página web del disco](#paso-3-el-servidor-web-lee-la-p%C3%A1gina-web-del-disco)
   * [Paso 4: El servidor envía un mensaje de respuesta](#paso-4-el-servidor-env%C3%ADa-un-mensaje-de-respuesta)
   * [Paso 5: El navegador visualiza la página en la pantalla](#paso-5-el-navegador-visualiza-la-p%C3%A1gina-en-la-pantalla)
+  * [Ejercicios](#ejercicios)
 
 # Introducción
 
