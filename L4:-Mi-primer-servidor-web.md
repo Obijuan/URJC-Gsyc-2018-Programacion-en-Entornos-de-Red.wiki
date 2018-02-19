@@ -2,9 +2,19 @@
 
 Ya conocemos el modelo **cliente-servidor** por la [práctica de la semana pasada](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L3:-Sockets.-Modelo-Cliente---Servidor). Hemos programado un servidor que devuelve datos a un cliente (el precio de un servicio en €, moneda china y $), utilizando los **sockets** para hacer esta conexión
 
+(Figura cliente-servidor con sockets)
+
 En estas prácticas seguiremos **practicando con los sockets**. Pondremos en marcha un **servidor web**: es un programa que envía **páginas web** (HTML) a los clientes. Empezaremos por uno muy básico, construido a partir de lo que ya sabemos
 
 # La web
+
+La **web** sigue el **modelo cliente-servidor**. En internet hay unas máquinas, los **servidores web**, cuya misión es enviar las **páginas web** a los clientes que se conecten. Estos clientes son habitualmente nuestros **navegadores**
+
+(Dibujo svg con cliente (navegador) y servidor web)
+
+El proceso es el siguiente...
+
+
 
 # Mi primer servidor web
 
