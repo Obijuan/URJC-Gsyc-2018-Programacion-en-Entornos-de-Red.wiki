@@ -302,7 +302,7 @@ En el **servidor web verde** que hemos hecho, el contenido en html lo hemos crea
 * Una vez que los tienes funcionando, NO los pares
 * Comprueba que si se cambia el contenido de los ficheros f1 y f2 (con los servidores lanzados), los clientes recibirán las nuevas páginas web (sin necesidad de tener que lanzarlos)
 
-# Hyperenlaces de un servidor a otro
+# Creando nuestra pequeña Wold wide Web
 
 Ahora que ya tenemos nuestros servidores listos y funcionando. Vamos a jugar con ellos.
 
