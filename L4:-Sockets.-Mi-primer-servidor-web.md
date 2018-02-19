@@ -78,7 +78,7 @@ Este intercambio entre cliente y servidor se realiza mediante el [protocolo HTTP
 
 # Mi primer servidor web
 
-Este es el código python del **servidor web verde** que habéis probado antes. Cuando te conectas a él a través del navegador, muestra una **mini-página web** con el fondo verde y un texto
+Ahora pasamos a la acción. Vamos a probar nuestro propio servidor web. Este es el código python del **servidor web verde** que habéis probado antes. Cuando te conectas a él a través del navegador, muestra una **mini-página web** con el fondo verde y un texto
 
 ```python
 # Un servidor web muy basico, usando sockets directamente
