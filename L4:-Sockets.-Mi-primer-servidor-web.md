@@ -59,6 +59,10 @@ El cliente ha recibido el **fichero html** con la página web. Se lo muestra al 
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets-web-5.svg?sanitize=true)
 
+## Protocolo HTTP
+
+Este intercambio entre cliente y servidor se realiza mediante el **protocolo HTTP**. En este protocolo se especifica el **formato de los mensajes** y todos los detalles para que la comunicación se realice correctamente. El protocolo permite que tanto cliente como servidor hablen "el mismo idioma" y se puedan entender. Lo veremos en más detalle más adelante
+
 ## Ejercicios
 
 * **Ejercicio 1**: Conectarse al ordenador del profesor a través del navegador. Introducir la dirección IP directamente en el navegador ¿Qué sucede?
