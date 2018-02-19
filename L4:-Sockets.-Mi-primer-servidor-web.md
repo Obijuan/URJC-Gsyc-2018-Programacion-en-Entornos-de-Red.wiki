@@ -201,6 +201,10 @@ python3 server1.py
 ```
 * Abre el navegador y conéctate al servidor
 
+## Ejercicio 6: Estudia el código
+
+Dedícale 10 ó 15 minutos a **leer el código** y entender **cómo funciona**. Pregunta todo lo que no entiendas
+
 ## Ejercicio x: Modifica el texto y el color de la página web del servidor
 
 * Graba el fichero con el nombre **server2.py** y modifícalo
