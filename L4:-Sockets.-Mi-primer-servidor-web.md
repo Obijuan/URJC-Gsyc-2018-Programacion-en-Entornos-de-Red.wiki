@@ -28,6 +28,11 @@ Ahora el servidor y el cliente pueden **comunicarse** a través de sus "sockets 
 
 El cliente toma la iniciativa (siempre) y envía un **mensaje de solicitud**, para obtener la página web que quiere ver
 
+![Paso 2. Envío del mensaje de solicitud](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets-web-2.svg?sanitize=true)
+
+## Paso 3: El servidor web lee la página web del disco
+
+
 
 # Mi primer servidor web
 
