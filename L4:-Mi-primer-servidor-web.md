@@ -1,5 +1,7 @@
 # Introducción
 
+Ya conocemos el modelo cliente-servidor por la práctica de la semana pasada. Hemos programado un servidor que devuelve datos a un cliente (el precio de un servicio en €, moneda china y $)
+
 # La web
 
 # Mi primer servidor web
@@ -146,4 +148,8 @@ Puedes describir los **colores** bien con **texto en inglés**: red, pink, orang
 
 # Sirviendo ficheros HTML
 
+# Hyperenlaces de un servidor a otro
 
+* Ejerccio: dos servidores, enlazados de uno a otro por hiperlinks
+* Ejercicio: Crear un índice con los servidores de todos los compañeros de tu fila
+* Ejercicio: Elegid un representante
