@@ -187,7 +187,9 @@ El **código** está **comendado**. Para entender los detalles leerlo detenidame
 * Se **cierra el socket** de conexión con el cliente y se retorna al **bucle principal**
 * Se queda **esperando** la llegada de más clientes y se **repite el proceso**
 
-## Ejercicio x: Lanza el servidor web y conéctate desde el navegador
+## Ejercicio 5: Probando el servidor verde
+
+ **Lanza** el servidor web en tu ordenador y conéctate desde el **navegador**. Sigue los siguientes pasos
 
 * Escribe el programa y grábalo en el fichero **server1.py**
 * Configura el servidor: pon la IP de tu máquina y elige un puerto
