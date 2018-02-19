@@ -17,9 +17,10 @@
   * [Ejercicio 9: Conéctate a los servidores web de los compañeros de tu fila
 ](#ejercicio-9-con%C3%A9ctate-a-los-servidores-web-de-los-compa%C3%B1eros-de-tu-fila)
  * [Páginas HTML](#p%C3%A1ginas-html) 
+   * [Ejercicio 10: Crea tu primera página web](#ejercicio-10-crea-tu-primera-p%C3%A1gina-web)
+   * [Ejercicio 11: Modifica la página web](#ejercicio-11-modifica-la-p%C3%A1gina-web)
 * [Sirviendo ficheros HTML](#sirviendo-ficheros-html) 
-  * [Ejercicio 10: Crea tu primera página web](#ejercicio-10-crea-tu-primera-p%C3%A1gina-web)
-  * [Ejercicio 11: Modifica la página web](#ejercicio-11-modifica-la-p%C3%A1gina-web)
+  * [Ejercicio 12: Servidor web con lectura de fichero html desde disco](#ejercicio-12-servidor-web-con-lectura-de-fichero-html-del-disco)
 * [Creando nuestra pequeña world wide web](#hyperenlaces-de-un-servidor-a-otro)
 
 # Introducción
