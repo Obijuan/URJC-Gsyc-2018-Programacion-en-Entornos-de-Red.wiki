@@ -125,13 +125,25 @@ python3 server1.py
 
 ## Ejercicio x: Modifica el texto y el color de la página web del servidor
 
-* Elige un color para el fondo
-* El color lo puedes configurar en la línea HTML que pone:
+* Graba el fichero con el nombre **server2.py** y modifícalo
+* Elige un **color** para el **fondo**
+* El color lo puedes configurar en la línea **HTML** que pone:
 
 ```html
  <body style='background-color: blue'>
 ```
 
-Puedes describir los colores bien con **texto en inglés**: red, pink, orange, lightblue, black... o bien con un número en hexadecimal que indica la cantidad de cada uno de los colores básicos. Por ejemplo: #FFFF00 es amarillo
+Puedes describir los **colores** bien con **texto en inglés**: red, pink, orange, lightblue, black... o bien con un número en **hexadecimal** que indica la cantidad de cada uno de los colores básicos. Por ejemplo: #FFFF00 es amarillo
+
+* Cambia el texto y escribe un **mensaje personalizado**
+* Lanza el servidor
+
+## Ejercicio x: Lanza los dos servidores server1.py y server2.py en diferentes terminales
+
+## Ejercicio x: Conéctate a los servidores web de los compañeros de tu fila
+
+# Páginas HTML 
+
+# Sirviendo ficheros HTML
 
 
