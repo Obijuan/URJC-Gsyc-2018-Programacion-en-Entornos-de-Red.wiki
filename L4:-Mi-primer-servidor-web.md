@@ -6,7 +6,7 @@
 
 Este es el código python del **servidor web verde** que habéis probado antes
 
-```python3
+```python
 # Un servidor web muy basico, usando sockets directamente
 import socket
 
