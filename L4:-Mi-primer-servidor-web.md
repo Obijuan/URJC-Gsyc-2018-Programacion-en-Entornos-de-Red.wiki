@@ -102,13 +102,13 @@ except socket.error:
     print("Lanzalo en otro puerto (y verifica la IP)")
 ```
 
-El código está comendado. Para entender los detalles leerlo detenidamente. Aquí va un resumen:
+El **código** está **comendado**. Para entender los detalles leerlo detenidamente. Aquí va un **resumen**:
 
-* El servidor crea un socket y lo configura. Será el usado para recibir las conexiones de los clientes
-* Se queda bloqueado, esperando a que le lleguen conexiones de clientes. Mientras no hay ningún cliente conectado no hace nada. Sólo espera
-* Cuando se conecta un cliente se obtiene otro socket por el que se realizará la comunicación con el cliente. El socket anterior es para atender las peticiones de conexión, el nuevo es para en envío y recepción de datos
-* Se llama a la función **process_client()**, pasándole el socket como argumento, para atender al cliente
-* Esta función se encarga de leer el mensaje de solicitud del cliente y crear uno nuevo de respuesta, que incluye como contenido la mini-página web a entregar al cliente
-* Se cierra el socket de conexión con el cliente y se retorna al bucle principal
-* Se queda esperando la llegada de más clientes y se repite el proceso
+* El **servidor** crea un **socket** y lo **configura**. Será el usado para recibir las conexiones de los clientes
+* Se queda **bloqueado**, esperando a que le lleguen conexiones de clientes. Mientras no hay ningún cliente conectado no hace nada. **Sólo espera**
+* Cuando se **conecta un cliente** se obtiene otro **socket** por el que se realizará la **comunicación con el cliente**. El socket anterior es para **atender las peticiones de conexión**, mientras que el nuevo es para en **envío y recepción de datos**
+* Se llama a la función **process_client()**, pasándole el socket como argumento, para **atender al cliente**
+* Esta función se encarga de leer el **mensaje de solicitud** del cliente y crear uno nuevo de **respuesta**, que incluye como **contenido** la mini-página web a entregar al cliente, que está escrita en **HTML**
+* Se **cierra el socket** de conexión con el cliente y se retorna al **bucle principal**
+* Se queda **esperando** la llegada de más clientes y se **repite el proceso**
 
