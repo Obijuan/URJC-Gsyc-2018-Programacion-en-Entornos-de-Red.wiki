@@ -12,6 +12,7 @@
 * [Mi primer servidor web](#mi-primer-servidor-web)
   * [Ejercicio 5: Probando el servidor "Verde"](#ejercicio-5-probando-el-servidor-verde)
   * [Ejercicio 6: Estudia el código](#ejercicio-6-estudia-el-c%C3%B3digo)
+   
 
 # Introducción
 
@@ -206,7 +207,7 @@ python3 server1.py
 
 Dedícale 10 ó 15 minutos a **leer el código** y entender **cómo funciona**. Pregunta todo lo que no entiendas
 
-## Ejercicio x: Modifica el texto y el color de la página web del servidor
+## Ejercicio 7: Modifica el texto y el color de la página web del servidor
 
 * Graba el fichero con el nombre **server2.py** y modifícalo
 * Elige un **color** para el **fondo**
