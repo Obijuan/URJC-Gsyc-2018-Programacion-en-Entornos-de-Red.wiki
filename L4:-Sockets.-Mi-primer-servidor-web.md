@@ -1,6 +1,6 @@
 # Contenido
 
-* ![Introducción](#Introducción)
+* [Introducción](#Introducción)
 
 # Introducción
 
