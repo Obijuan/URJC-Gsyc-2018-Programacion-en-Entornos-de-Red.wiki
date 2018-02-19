@@ -14,9 +14,11 @@ El **esquema original** es este:
 
 ![Dibujo del cliente-servidor web. Situación inicial](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets-web-0.svg?sanitize=true)
 
-Partimos de una máquina donde se ha arrancado el cliente (un **navegador**, por ejemplo Firefox). Tenemos otra máquina donde se ejecuta el **servidor web**, tiene almacenadas las pginas web (ficheros HTML) en el disco. Este servidor tiene un socket por donde escucha las peticiones que le llegan de los clientes
+Partimos de una máquina donde se ha arrancado el cliente (un **navegador**, por ejemplo Firefox). Tenemos otra máquina donde se ejecuta el **servidor web**, tiene almacenadas las pginas web (ficheros HTML) en el disco. Este servidor tiene un **socket** por donde escucha las **peticiones** que le llegan de los clientes. **El puerto por defecto para la web es el 80**
 
+* **Paso 1**: Envío de mensaje de solicitud
 
+Cuando escribimos la URL en el navegador, estamos solicitando
 
 
 # Mi primer servidor web
