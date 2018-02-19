@@ -44,6 +44,10 @@ El servidor construye un **mensaje de respuesta**, que está formado por varios 
 
 ## Paso 5: El navegador visualiza la página en la pantalla
 
+El cliente ha recibido el **fichero html** con la página web. Se lo muestra al usuario en la **pantalla**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets-web-5.svg?sanitize=true)
+
 # Mi primer servidor web
 
 Este es el código python del **servidor web verde** que habéis probado antes. Cuando te conectas a él a través del navegador, muestra una **mini-página web** con el fondo verde y un texto
