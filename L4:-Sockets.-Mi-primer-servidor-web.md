@@ -195,7 +195,7 @@ El **código** está **comendado**. Para entender los detalles leerlo detenidame
 
  **Lanza** el servidor web en tu ordenador y conéctate desde el **navegador**. Sigue los siguientes pasos
 
-* Escribe el programa y grábalo en el fichero **server1.py**
+* Escribe el programa y **grábalo** en el fichero **server1.py**
 * Configura el servidor: pon la IP de tu máquina y elige un puerto
 * Ejecútalo con el comando:
 
@@ -210,7 +210,7 @@ Dedícale 10 ó 15 minutos a **leer el código** y entender **cómo funciona**. 
 
 ## Ejercicio 7: Modifica el texto y el color de la página web del servidor
 
-* Graba el fichero con el nombre **server2.py** y modifícalo
+* **Graba** el fichero con el nombre **server2.py** y modifícalo
 * Elige un **color** para el **fondo**
 * El color lo puedes configurar en la línea **HTML** que pone:
 
@@ -223,7 +223,11 @@ Puedes describir los **colores** bien con **texto en inglés**: red, pink, orang
 * Cambia el texto y escribe un **mensaje personalizado**
 * Lanza el servidor
 
-## Ejercicio x: Lanza los dos servidores server1.py y server2.py en diferentes terminales
+## Ejercicio 8: Lanza los dos servidores server1.py y server2.py
+
+* Abre dos terminales, y lanza en cada uno de ellos un servidor. Uno será el servidor "Verde". El otro será el tuyo modificado
+* Conéctate a ambos desde diferentes pestañas del navegador
+
 
 ## Ejercicio x: Conéctate a los servidores web de los compañeros de tu fila
 
