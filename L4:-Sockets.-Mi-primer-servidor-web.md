@@ -12,7 +12,7 @@ La **web** sigue el **modelo cliente-servidor**. En internet hay unas máquinas,
 
 El **esquema original** es este:
 
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets-web-0.svg?sanitizer=true)
+![Dibujo del cliente-servidor web. Situación inicial](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets-web-0.svg?sanitize=true)
 
 Partimos de una máquina donde se ha arrancado el cliente (un **navegador**, por ejemplo Firefox). Tenemos otra máquina donde se ejecuta el **servidor web**, tiene almacenadas las pginas web (ficheros HTML) en el disco. Este servidor tiene un socket por donde escucha las peticiones que le llegan de los clientes
 
