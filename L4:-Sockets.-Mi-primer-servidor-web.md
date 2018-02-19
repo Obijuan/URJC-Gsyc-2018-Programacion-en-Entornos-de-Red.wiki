@@ -2,6 +2,8 @@
 
 * [Introducción](#introducci%C3%B3n)
 
+# Introducción
+
 Ya conocemos el modelo **cliente-servidor** por la [práctica de la semana pasada](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L3:-Sockets.-Modelo-Cliente---Servidor). Hemos programado un servidor que devuelve datos a un cliente (el precio de un servicio en €, moneda china y $), utilizando los **sockets** para hacer esta conexión
 
 ![Dibujo cliente-servidor con sockets](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets.svg?sanitize=true)
