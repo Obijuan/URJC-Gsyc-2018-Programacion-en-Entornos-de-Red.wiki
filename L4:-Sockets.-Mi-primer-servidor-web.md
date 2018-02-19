@@ -50,6 +50,14 @@ El cliente ha recibido el **fichero html** con la página web. Se lo muestra al 
 
 # Ejercicios
 
+* **Ejercicio 1**: Conectarse al ordenador del profesor a través del navegador. Introducir la dirección IP directamente en el navegador ¿Qué sucede?
+
+* **Ejercicio 2**: El profesor lanzará un servidor web en una IP y un puerto. Conectarse por el navegador. ¿Qué sucede ahora?
+
+* **Ejercicio 3**: Conectarse desde el móvil o desde un portátil externo (conectados a Eduroam). ¿Qué sucede?
+
+
+* **Ejercicio 4**: Conectarse a esta otra IP/Puerto con el móvil (a través de Eduroam) y desde el ordenador del laboratorio
 
 
 # Mi primer servidor web
