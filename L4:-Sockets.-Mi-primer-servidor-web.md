@@ -244,12 +244,21 @@ La **estructura básica** de los documentos es esta:
 ```html
 <!doctype html>
 <html>
+
+  <head>
+    <meta charset="utf-8">
+    <title>Verde</title>
+  </head>
+
    <body style='background-color: green'>
       <h1>Hola!</h2>
       <p>Soy el servidor Verde!!</p>
    </body>
+
 </html>
 ```
+
+La información puesta entre las etiquetas \<head> es la cabeza. No contiene información para visualizar, sino para el navegador (idioma, codificación de los caracteres, título a poner en la pestaña...). Lo que se encuentra entre las etiquetas \<body> es el cuerpo. Esta es la información que se visualiza en la pantalla
 
 # Sirviendo ficheros HTML
 
