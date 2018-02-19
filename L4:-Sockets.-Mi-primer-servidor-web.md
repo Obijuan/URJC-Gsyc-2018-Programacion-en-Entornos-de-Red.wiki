@@ -237,6 +237,20 @@ Lanza los dos servidores. Pregunta a tus compañeros de fila por sus IPs y puert
 
 # Páginas HTML 
 
+Las páginas web se hacen mediante un **lenguaje de marcas** denominado **HTML**. La última versión es el [HTML5](https://es.wikipedia.org/wiki/HTML5)
+
+La **estructura básica** de los documentos es esta:
+
+```html
+<!doctype html>
+<html>
+   <body style='background-color: green'>
+      <h1>Hola!</h2>
+      <p>Soy el servidor Verde!!</p>
+   </body>
+</html>
+```
+
 # Sirviendo ficheros HTML
 
 # Hyperenlaces de un servidor a otro
