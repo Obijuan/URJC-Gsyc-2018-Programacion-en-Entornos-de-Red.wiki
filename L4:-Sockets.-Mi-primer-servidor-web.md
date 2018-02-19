@@ -258,7 +258,26 @@ La **estructura básica** de los documentos es esta:
 </html>
 ```
 
-La información puesta entre las etiquetas \<head> es la cabeza. No contiene información para visualizar, sino para el navegador (idioma, codificación de los caracteres, título a poner en la pestaña...). Lo que se encuentra entre las etiquetas \<body> es el cuerpo. Esta es la información que se visualiza en la pantalla
+La información puesta entre las etiquetas **\<head>** es la **cabeza**. No contiene información para visualizar, sino para el navegador (idioma, codificación de los caracteres, título a poner en la pestaña...). Lo que se encuentra entre las etiquetas **\<body>** es el **cuerpo**. Esta es la información que se visualiza en la pantalla
+
+## Ejercicio 10: Crea tu primera página web
+
+* Con el **editor de textos** Atom, crea un fichero llamado **index.html** con el código html del ejemplo anterior
+* Desde una pentaña del navegador escribe: **file://** y navega hasta el directorio donde lo hayas guardado el fichero index.hmtl
+* Clica sobre él y lo verás visualizado en la pantalla
+
+## Ejercicio 11: Modifica la página web
+
+* Haz algunos cambios en tu página (color de fondo, texto...)
+* No es el objetivo que seas un maestro del html, sino simplemente jugar un poco con él, para familiarizarte
+* En los [tutoriales del W3cshool](https://www.w3schools.com/) hay muchos ejemplos y es un buen sitio para aprender (si te intersa saber más de html y la web en general)
+* En este otro enlace tienes una mini-guía sobre cómo empezar con html en los laboratorios de linux de la URJC: [HTML5: Estructurando la información](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/wiki/HTML5:-Estructurando-la-informaci%C3%B3n)
+
+* Una de las cosas que debes aprender es a crear enlaces a otras páginas. En este ejemplo verás cómo añadir un enlace a la página de la URJC. Pruébalo y modifícalo para enlazar a otras webs
+
+```html
+<a href="http://www.urjc.es">Enlace al otro servidor</a>
+```
 
 # Sirviendo ficheros HTML
 
