@@ -4,6 +4,7 @@
 * [La web](#la-web)
   * [Paso 1: Establecimiento de la conexión](#paso-1-establecimiento-de-la-conexi%C3%B3n)
   * [Paso 2: Cliente envía mensaje de solicitud de página web](#paso-2-cliente-env%C3%ADa-mensaje-de-solicitud-de-p%C3%A1gina-web)
+  * [Paso 3: El servidor web lee la página web del disco](#paso-3-el-servidor-web-lee-la-p%C3%A1gina-web-del-disco)
 
 # Introducción
 
