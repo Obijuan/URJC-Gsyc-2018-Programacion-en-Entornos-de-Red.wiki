@@ -4,7 +4,7 @@
 
 # Mi primer servidor web
 
-Este es el código python del **servidor web verde** que habéis probado antes
+Este es el código python del **servidor web verde** que habéis probado antes. Cuando te conectas por el navegador muestra una **mini-página web** con el fondo verde y un texto
 
 ```python
 # Un servidor web muy basico, usando sockets directamente
@@ -94,7 +94,7 @@ try:
         process_client(clientsocket)
 
 except socket.error:
-    print("Problemas using port %i. Do you have permission?" % PORT)
+    print("Problemas usando el puerto port %i. Do you have permission?" % PORT)
 ```
-
+El código está comendado
 
