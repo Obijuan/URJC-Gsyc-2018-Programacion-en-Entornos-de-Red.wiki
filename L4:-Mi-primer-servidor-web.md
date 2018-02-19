@@ -61,6 +61,10 @@ def process_client(clientsocket):
     clientsocket.close()
 
 
+# -----------------------------------------------
+# ------ Aqui comienza a ejecutarse el servidor
+# -----------------------------------------------
+
 # Crear un socket para el servidor. Es por el que llegan las
 # peticiones de los clientes. Sentido: Cliente -> Servidor
 serversocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
@@ -94,7 +98,11 @@ try:
         process_client(clientsocket)
 
 except socket.error:
-    print("Problemas usando el puerto port %i. Do you have permission?" % PORT)
+    print("Problemas usando el puerto {}".format(PORT))
+    print("Lanzalo en otro puerto (y verifica la IP)")
 ```
-El código está comendado
+
+El código está comendado. Para entender los detalles leerlo detenidamente. Aquí va un resumen:
+
+* 
 
