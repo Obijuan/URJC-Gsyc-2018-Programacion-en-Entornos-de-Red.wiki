@@ -20,7 +20,7 @@ Partimos de una máquina donde se ha arrancado el cliente (un **navegador**, por
 
 Cuando escribimos la **URL** en el navegador, estamos solicitando una página web del servidor. En el cliente se crea un socket y se establece la **conexión con el servidor**. El servidor crea un nuevo **socket** de **envío/recepción** de datos para  **comunicarse** con el cliente. El socket original sigue permaneciendo a la escucha para recibir nuevas peticiones
 
-
+![Paso 1: Establecimiento de la conexión](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets-web-1.svg?sanitize=true)
 
 
 # Mi primer servidor web
