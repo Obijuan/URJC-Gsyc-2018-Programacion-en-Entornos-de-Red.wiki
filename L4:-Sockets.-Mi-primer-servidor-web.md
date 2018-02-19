@@ -38,6 +38,12 @@ El servidor recibe la **solicitud** y accede a su **disco** para leer la **pági
 
 ## Paso 4: El servidor envía un mensaje de respuesta
 
+El servidor construye un **mensaje de respuesta**, que está formado por varios campos. Y al final incluye el contenido web solicitado. Se lo envía al cliente y cierra la conexión. Se queda esperando a atender a nuevos clientes
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets-web-4.svg?sanitize=true)
+
+## Paso 5: El navegador visualiza la página en la pantalla
+
 # Mi primer servidor web
 
 Este es el código python del **servidor web verde** que habéis probado antes. Cuando te conectas a él a través del navegador, muestra una **mini-página web** con el fondo verde y un texto
