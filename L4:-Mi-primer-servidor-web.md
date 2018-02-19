@@ -112,3 +112,26 @@ El **código** está **comendado**. Para entender los detalles leerlo detenidame
 * Se **cierra el socket** de conexión con el cliente y se retorna al **bucle principal**
 * Se queda **esperando** la llegada de más clientes y se **repite el proceso**
 
+## Ejercicio x: Lanza el servidor web y conéctate desde el navegador
+
+* Escribe el programa y grábalo en el fichero **server1.py**
+* Configura el servidor: pon la IP de tu máquina y elige un puerto
+* Ejecútalo con el comando:
+
+```
+python3 server1.py
+```
+* Abre el navegador y conéctate al servidor
+
+## Ejercicio x: Modifica el texto y el color de la página web del servidor
+
+* Elige un color para el fondo
+* El color lo puedes configurar en la línea HTML que pone:
+
+```html
+ <body style='background-color: blue'>
+```
+
+Puedes describir los colores bien con **texto en inglés**: red, pink, orange, lightblue, black... o bien con un número en hexadecimal que indica la cantidad de cada uno de los colores básicos. Por ejemplo: #FFFF00 es amarillo
+
+
