@@ -229,8 +229,9 @@ Puedes describir los **colores** bien con **texto en inglés**: red, pink, orang
 * Abre dos terminales, y lanza en cada uno de ellos un servidor. Uno será el servidor "Verde". El otro será el tuyo modificado
 * Conéctate a ambos desde diferentes pestañas del navegador
 
+## Ejercicio 9: Conéctate a los servidores web de los compañeros de tu fila
 
-## Ejercicio x: Conéctate a los servidores web de los compañeros de tu fila
+Lanza los dos servidores. Pregunta a tus compañeros de fila por sus IPs y puertos y conéctate a los servidores de todos ellos. **Uno en cada pestaña**
 
 # Páginas HTML 
 
