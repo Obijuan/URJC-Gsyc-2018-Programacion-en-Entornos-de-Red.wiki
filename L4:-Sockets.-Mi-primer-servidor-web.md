@@ -16,11 +16,17 @@ El **esquema original** es este:
 
 Partimos de una máquina donde se ha arrancado el cliente (un **navegador**, por ejemplo Firefox). Tenemos otra máquina donde se ejecuta el **servidor web**, tiene almacenadas las pginas web (ficheros HTML) en el disco. Este servidor tiene un **socket** por donde escucha las **peticiones** que le llegan de los clientes. **El puerto por defecto para la web es el 80**
 
-* **Paso 1**: Establecimiento de la conexión
+## Paso 1: Establecimiento de la conexión
 
 Cuando escribimos la **URL** en el navegador, estamos solicitando una página web del servidor. En el cliente se crea un socket y se establece la **conexión con el servidor**. El servidor crea un nuevo **socket** de **envío/recepción** de datos para  **comunicarse** con el cliente. El socket original sigue permaneciendo a la escucha para recibir nuevas peticiones
 
 ![Paso 1: Establecimiento de la conexión](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L4/src/client-server-sockets-web-1.svg?sanitize=true)
+
+Ahora el servidor y el cliente pueden **comunicarse** a través de sus "sockets azules". Al **escribir** envían datos y al leer los **reciben**. Hay una **comunicación bidireccional** establecida
+
+## Paso 2: Cliente envía mensaje de solicitud de página web
+
+El cliente toma la iniciativa (siempre) y envía un **mensaje de solicitud**, para obtener la página web que quiere ver
 
 
 # Mi primer servidor web
