@@ -36,3 +36,10 @@ La clave de este ejercicio es **procesar el mensaje del cliente**. De todo lo re
 
 # Ejercicio 3: (Avanzado) Servidor web, con índice dinámico de ficheros html disponibles
 
+Este ejercicio es **Opcional**. Está puesto sólo para aquellos estudiantes con un  nivel más avanzado y que tras terminar el ejercicio 2, quieran seguir **profundizando** en la programación del servidor web en python
+
+El objetivo es tener un **servidor web** capaz de devolver **cualquier fichero .html solicitado** que se encuentre en el mismo directorio donde se ejecuta el servidor. En caso de no encontrarse se devolverá la página **error.html**
+
+Además, se incluirá la URL especial  **http://IP:Puerto/list** que devolverá la **lista de todos los ficheros html** disponibles en el directorio del servidor. Esto se hará dinámicamente, por supuesto. De manera que si se añade un html nuevo, aparecerá automáticamente en ese listado (Es equivalente a lo que se obtiene cuando ponemos file:/// en el navegador)
+
+La página índice (index.html) incluirá un enlace a esta URL para que el usuario pueda ver qué ficheros hay disponibles
