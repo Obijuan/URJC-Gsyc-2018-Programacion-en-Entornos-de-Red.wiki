@@ -14,10 +14,16 @@ El **código** lo puedes bajar de aquí: [server_web_file.py](https://github.com
 
 Una vez que lo tengas funcionando, **estudia el código** y asegúrate de que lo entiendes. Fíjate en **cómo se genera el mensaje de respuesta** y contrástalo con lo que ya sabes sobre el **formato de los mensajes de respuesta HTTP**
 
-
 # Ejercicio 2: Servidor web con procesamiento básico de las solicitudes
 
-* Modificar el servidor web para procesar las peticiones del cliente
+El servidor anterior es bastante tonto. Siempre envía el mismo fichero html le pida el cliente lo que le pida. En este ejercicio se pide **programar un servidor web** capaz de atender **tres URLs** diferentes:
+
+* Las URLs **http://IP:Puerto/** y **http://IP:Puerto/index.html** deberán devolver el fichero **index.html** (que pone el fondo verde)
+
+* La URL **http://IP:Puerto/blue** devolverá el fichero **blue.html** (que tendrá el fondo azul)
+
+* Si se recibe **cualquier otra URL** se enviará el fichero **error.html** (con el fondo rojo)
+
 
 # Ejercicio 3: (Avanzado) Servidor web, con índice dinámico de ficheros html disponibles
 
