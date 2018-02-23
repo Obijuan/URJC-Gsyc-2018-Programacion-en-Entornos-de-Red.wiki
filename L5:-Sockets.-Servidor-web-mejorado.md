@@ -6,6 +6,14 @@ Esta práctica ya **NO será guiada**, como las anteriores. Se proponen tres enu
 
 # Ejercicio 1: Servidor web de un fichero
 
+En la [práctica anterior]() comenzamos con un servidor web que enviaba siempre el mismo contenido HTML, contenido en el propio servidor. Lo modificamos para leer este contenido del fichero **index.html**
+
+El objetivo de este ejercicio es poner en marcha ese servidor, configurarlo para que funcione en nuestro ordenador, y asegurarnos de que funciona correctamente
+
+El código lo puedes bajar de aquí, así como el fichero index.html
+
+Una vez que lo tengas funcionando, revisa el código y asegúrate de que lo entiendes. Fíjate en cómo se genera el mensaje de respuesta y contrástalo con lo que ya sabes sobre el formato de los mensajes de respuesta
+
 ## Puesta en marcha del servidor web del fichero index.html
 
 * Puesta en marcha del servidor
