@@ -48,4 +48,4 @@ El objetivo es tener un **servidor web** capaz de devolver **cualquier fichero .
 
 Además, se incluirá la URL especial  **http://IP:Puerto/list** que devolverá la **lista de todos los ficheros html** disponibles en el directorio del servidor. Esto se hará dinámicamente, por supuesto. De manera que si se añade un html nuevo, aparecerá automáticamente en ese listado (Es equivalente a lo que se obtiene cuando ponemos file:/// en el navegador)
 
-La página índice (index.html) incluirá un enlace a esta URL para que el usuario pueda ver qué ficheros hay disponibles
+La página índice (**index.html**) incluirá un enlace a esta URL para que el usuario pueda ver qué ficheros hay disponibles
