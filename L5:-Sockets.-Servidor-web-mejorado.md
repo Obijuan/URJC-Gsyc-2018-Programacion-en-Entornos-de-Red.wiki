@@ -8,7 +8,7 @@ Esta práctica ya **NO será guiada**, como las anteriores. Se proponen tres enu
 
 * Puesta en marcha del servidor
 
-# Ejercicio 2: Servidor web con procesamiento básico de las solicitud del cliente
+# Ejercicio 2: Servidor web con procesamiento básico de las solicitudes del cliente
 
 * Modificar el servidor web para procesar las peticiones del cliente
 
