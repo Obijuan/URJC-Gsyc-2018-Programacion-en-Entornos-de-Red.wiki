@@ -4,7 +4,9 @@ El objetivo de esta **sesión de laboratorio** es poner en práctica los conocim
 
 Esta práctica ya **NO será guiada**, como las anteriores. Se proponen tres enunciados, en orden creciente de complejidad, que deberás resolver por tu cuenta
 
-# Ejercicio 1: Puesta en marcha del servidor web del fichero index.html
+# Ejercicio 1 (fácil)
+
+## Puesta en marcha del servidor web del fichero index.html
 
 * Puesta en marcha del servidor
 
