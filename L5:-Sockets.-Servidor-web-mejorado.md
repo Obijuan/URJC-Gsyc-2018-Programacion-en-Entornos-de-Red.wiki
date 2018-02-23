@@ -6,6 +6,8 @@ Esta práctica ya **NO será guiada**, como las anteriores. Se proponen tres enu
 
 # Ejercicio 1: Servidor web de un fichero
 
+* **Dificultad**: Baja
+
 En la [práctica anterior](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L4:-Sockets.-Mi-primer-servidor-web) comenzamos con un servidor web que enviaba siempre el mismo contenido HTML, almacenado en el propio **código python** del servidor. Lo modificamos para leer este contenido desde fichero **index.html**
 
 El **objetivo** es poner en marcha ese servidor, configurarlo para que funcione en nuestro ordenador, y asegurarnos de que funciona correctamente
@@ -15,6 +17,8 @@ El **código** lo puedes bajar de aquí: [server_web_file.py](https://github.com
 Una vez que lo tengas funcionando, **estudia el código** y asegúrate de que lo entiendes. Fíjate en **cómo se genera el mensaje de respuesta** y contrástalo con lo que ya sabes sobre el **formato de los mensajes de respuesta HTTP**
 
 # Ejercicio 2: Servidor web con procesamiento básico de las solicitudes
+
+* **Dificultad**: Media
 
 El servidor anterior es bastante tonto. Siempre envía el mismo fichero html le pida el cliente lo que le pida. En este ejercicio se pide **programar un servidor web** capaz de atender **tres URLs** diferentes:
 
@@ -35,6 +39,8 @@ Se tendrán en cuenta también las **siguientes consideraciones**:
 La clave de este ejercicio es **procesar el mensaje del cliente**. De todo lo recibido en la petición, deberemos quedarnos sólo con la parte que nos interesa (el resto la descartamos). Dado que el mensaje recibido es una **cadena de texto**, deberemos buscar los **métodos** necesarios para separar este mensaje en líneas, y de las líneas que nos interesen obtener los "trocitos" que necesitaremos para procesar la petición
 
 # Ejercicio 3: (Avanzado) Servidor web, con índice dinámico de ficheros html disponibles
+
+* **Dificultad**: alta
 
 Este ejercicio es **Opcional**. Está puesto sólo para aquellos estudiantes con un  nivel más avanzado y que tras terminar el ejercicio 2, quieran seguir **profundizando** en la programación del servidor web en python
 
