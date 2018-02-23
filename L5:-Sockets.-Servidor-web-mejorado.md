@@ -32,7 +32,7 @@ Se tendrán en cuenta también las **siguientes consideraciones**:
 
 ## Claves
 
-La clave de este ejercicio es **procesar el mensaje del cliente**. De todo lo recibido en la petición, deberemos quedarnos sólo con la parte que nos interesa (el resto la descartamos)
+La clave de este ejercicio es **procesar el mensaje del cliente**. De todo lo recibido en la petición, deberemos quedarnos sólo con la parte que nos interesa (el resto la descartamos). Dado que el mensaje recibido es una **cadena de texto**, deberemos buscar los **métodos** necesarios para separar este mensaje en líneas, y de las líneas que nos interesen obtener los "trocitos" que necesitaremos para procesar la petición
 
 # Ejercicio 3: (Avanzado) Servidor web, con índice dinámico de ficheros html disponibles
 
