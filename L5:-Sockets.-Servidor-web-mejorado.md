@@ -6,9 +6,9 @@ Esta práctica ya **NO será guiada**, como las anteriores. Se proponen tres enu
 
 # Ejercicio 1: Servidor web de un fichero
 
-En la [práctica anterior]() comenzamos con un servidor web que enviaba siempre el mismo contenido HTML, contenido en el propio servidor. Lo modificamos para leer este contenido del fichero **index.html**
+En la [práctica anterior](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L4:-Sockets.-Mi-primer-servidor-web) comenzamos con un servidor web que enviaba siempre el mismo contenido HTML, almacenado en el propio **código python** del servidor. Lo modificamos para leer este contenido desde fichero **index.html**
 
-El objetivo de este ejercicio es poner en marcha ese servidor, configurarlo para que funcione en nuestro ordenador, y asegurarnos de que funciona correctamente
+El **objetivo** es poner en marcha ese servidor, configurarlo para que funcione en nuestro ordenador, y asegurarnos de que funciona correctamente
 
 El código lo puedes bajar de aquí, así como el fichero index.html
 
