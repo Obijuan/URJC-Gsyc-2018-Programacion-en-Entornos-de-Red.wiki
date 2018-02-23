@@ -14,7 +14,6 @@ El **código** lo puedes bajar de aquí: [server_web_file.py](https://github.com
 
 Una vez que lo tengas funcionando, **estudia el código** y asegúrate de que lo entiendes. Fíjate en **cómo se genera el mensaje de respuesta** y contrástalo con lo que ya sabes sobre el **formato de los mensajes de respuesta HTTP**
 
-* Puesta en marcha del servidor
 
 # Ejercicio 2: Servidor web con procesamiento básico de las solicitudes
 
