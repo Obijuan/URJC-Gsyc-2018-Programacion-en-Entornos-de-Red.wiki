@@ -24,6 +24,15 @@ El servidor anterior es bastante tonto. Siempre envía el mismo fichero html le 
 
 * Si se recibe **cualquier otra URL** se enviará el fichero **error.html** (con el fondo rojo)
 
+Se tendrán en cuenta también las **siguientes consideraciones**:
+
+* Sólo se atenderán **peticiones GET**. Si se recibe cualquier otra petición, no se atenderá, ni se enviará mensaje de respuesta. Simplemente se ignorará el mensaje recibido
+
+* No se tendrán en cuenta, a la hora de programar, los error relacionados con la lectura de los ficheros, o índices fuera de rango (para hacer más fácil el procesamiento del mensaje recibido). Se dará por sentado que el mensaje recibido es **sintácticamente correcto**
+
+## Claves
+
+La clave de este ejercicio es **procesar el mensaje del cliente**. De todo lo recibido en la petición, deberemos quedarnos sólo con la parte que nos interesa (el resto la descartamos)
 
 # Ejercicio 3: (Avanzado) Servidor web, con índice dinámico de ficheros html disponibles
 
