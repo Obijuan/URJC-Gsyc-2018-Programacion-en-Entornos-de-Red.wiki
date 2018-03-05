@@ -76,7 +76,7 @@ Profundizaremos un poco más, y pondremos en marcha un **servidor web** en el qu
 
 ## Ejercicio 4: Server2.py
 
-A continuación se muestra un ejemplo con nuestro propio manejador, para procesar las peticiones tipo GET. Realizar lo siguiente:
+A continuación se muestra un ejemplo con nuestro propio manejador, para procesar las **peticiones tipo GET**. Realizar lo siguiente:
 
 * **Estudiar** el código del servidor
 
