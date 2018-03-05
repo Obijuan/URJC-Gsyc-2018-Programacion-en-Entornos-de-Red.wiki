@@ -15,6 +15,14 @@ Serving HTTP on 0.0.0.0 port 8000 (http://0.0.0.0:8000/) ...
 ```
 * Abrir el navegador y conectarse a la URL: **http://0.0.0.0:8000/** Sería equivalente usar **http://localhost:8000** así como nuestra dirección IP y el puerto 8000:  **http://10.1.144.74:8000**
 
+Nos aparecerá un listado con todos los ficheros disponibles en el directorio **server_web**:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-01.png)
+
+Si pinchamos por ejemplo en la página **pink.html**, nos aparecerá esto
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-02.png)
+
 
 TODO
 
