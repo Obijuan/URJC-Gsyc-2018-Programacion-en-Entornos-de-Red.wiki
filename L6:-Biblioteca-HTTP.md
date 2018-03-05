@@ -1,3 +1,9 @@
+# Contenido
+* [Introducción](#introducci%C3%B3n)
+* [Servidor web de la biblioteca HTTP](#servidor-web-de-la-biblioteca-http)  
+  * [Ejercicio 1: Lanzar servidor y ponerlo en marcha](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP#ejercicio-1-lanzar-servidor-y-ponerlo-en-marcha)
+  * [Ejercicio 2: Conectarse a los servidores de otros compañeros](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP#ejercicio-2-conectarse-a-los-servidores-de-otros-compa%C3%B1eros)
+
 # Introducción
 
 Python incluye la [biblioteca HTTP](https://docs.python.org/3/library/http.html) para implementar **servidores web**, y **clientes**, más fácilmente. En la práctica anterior hicimos un [servidor web usando directamente sockets](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L5:-Sockets.-Servidor-web-mejorado). En esta practicaremos haciendo servidores con esta biblioteca
