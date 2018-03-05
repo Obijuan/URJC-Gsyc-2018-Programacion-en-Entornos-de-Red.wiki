@@ -33,6 +33,12 @@ Modificar las páginas HTML, o añadir nuevas y conectarse a los servidores web 
 
 Empezaremos a hacer nuestro **servidor web con código en python**. En esta primera versión, usaremos el propio **manejador que incorpora la biblioteca HTTP**. Será un servidor igual que el que hemos probado en el ejercicio 1, pero escrito en python
 
+## Ejercicio 3: server1.py
+
+En este ejercicio pondremos en marcha este código, con la idea de entender qué es lo que hace
+
+* **Estudiar el código**
+
 ```python
 import http.server
 import socketserver
@@ -51,8 +57,14 @@ with socketserver.TCPServer(("", PORT), Handler) as httpd:
     # Entrar en el bucle principal
     # Las peticiones se atienden desde el manejador
     httpd.serve_forever()
-
 ```
+* Crear el fichero **server1.py**. Guardarlo en la carpeta **server_web** y lanzarlo:
+
+```bash
+python3 server1.py
+```
+
+* Abrir el navegador y probarlo. El funcionamiento es el mismo que el del ejercicio 1, pero con nuestro código python
 
 TODO
 
