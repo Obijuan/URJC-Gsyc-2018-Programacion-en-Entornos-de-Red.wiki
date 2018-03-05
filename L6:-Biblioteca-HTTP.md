@@ -68,6 +68,8 @@ python3 server1.py
 
 * Abrir el navegador y probarlo. El funcionamiento es el mismo que el del ejercicio 1, pero con nuestro código python
 
+# Servidor 2: Usando nuestro propio manejador
+
 TODO
 
 
