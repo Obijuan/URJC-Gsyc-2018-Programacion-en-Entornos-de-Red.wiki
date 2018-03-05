@@ -2,6 +2,8 @@
 
 Python incluye la [biblioteca HTTP](https://docs.python.org/3/library/http.html) para implementar **servidores web**, y **clientes**, más fácilmente. En la práctica anterior hicimos un [servidor web usando directamente sockets](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L5:-Sockets.-Servidor-web-mejorado). En esta practicaremos haciendo servidores con esta biblioteca
 
+Usaremos un enfoque descendente. Empezaremos por el servidor proporcionado por la propia biblioteca e iremos creando nuevos servidores para conocer los **detalles internos**
+
 # Servidor web de la biblioteca HTTP
 
 La biblioteca HTTP incluye un **ejemplo de servidor web**. Lo lanzaremos y lo configuraremos para servir páginas
