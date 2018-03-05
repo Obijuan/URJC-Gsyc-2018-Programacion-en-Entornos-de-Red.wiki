@@ -72,7 +72,7 @@ python3 server1.py
 
 # Servidor 2: Usando nuestro propio manejador
 
-TODO
+Profundizaremos un poco más, y pondremos en marcha un **servidor web** en el que el **manejador lo implementaremos nosotros**, con nuestro propio código. Será un **manejador muy simple**: sólo devolverá un mensaje en pantalla así como el nombre del recurso solicitado
 
 
 
