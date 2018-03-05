@@ -151,7 +151,7 @@ python3 server2.py
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-03.png)
 
-* Solicitar un recurso diferente, y comprobar lo que nos devuelve el servidor:
+* Solicitar un **recurso diferente**, y comprobar lo que nos devuelve el servidor:
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-04.png)
 
