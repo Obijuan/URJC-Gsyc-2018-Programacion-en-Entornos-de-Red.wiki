@@ -167,4 +167,37 @@ Este ejercicio es opcional, y sólo para aquellos que habiendo acabado los anter
 
 # Servidor 4: Envío con POST
 
+El siguiente ejemplo muestra cómo el servidor **recibe información introducida a través de un formulario**, usando el método **POST**
 
+El servidor es el mismo que los anteriores, pero ahora añadidos el método **do_POST()** en el manejador
+
+```python
+# POST. Este metodo se invoca automaticamente cada vez que se reciben
+    # una peticion POST
+    def do_POST(self):
+
+        # La primera linea del mensaje de respuesta es el
+        # status. Indicamos que OK
+        self.send_response(200)
+        self.send_header('Content-type', 'text/html')
+        self.end_headers()
+
+        # -- La informacion que nos envia el cliente llega en el cuerpo
+        # -- Leemos la longitud de los datos que nos envia de la
+        # -- cabecera "Content-Length"
+        content_length = int(self.headers['Content-Length'])
+
+        # -- Leemos los datos recibidos, y los mostramos en la consola del
+        # -- servidor
+        post_data = self.rfile.read(content_length).decode("utf-8")
+        print("Datos recibidos en servidor: {}".format(post_data))
+
+        # Este es el mensaje que enviamos al cliente: un texto y
+        # el eco de los datos recibidos del formulario
+        message = "<p>Datos enviados al servidor!</p>"
+        message += "<p> {} </p>".format(post_data)
+
+        # Enviar el mensaaje completo
+        self.wfile.write(bytes(message, "utf8"))
+        return
+```
