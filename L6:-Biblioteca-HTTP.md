@@ -33,6 +33,8 @@ Modificar las páginas HTML, o añadir nuevas y conectarse a los servidores web 
 
 Empezaremos a hacer nuestro **servidor web con código en python**. En esta primera versión, usaremos el propio **manejador que incorpora la biblioteca HTTP**. Será un servidor igual que el que hemos probado en el ejercicio 1, pero escrito en python
 
+[Esta es la documentación del módulo http.server](https://docs.python.org/3/library/http.server.html#module-http.server), para hacer servidores
+
 ## Ejercicio 3: server1.py
 
 En este ejercicio pondremos en marcha este código, con la idea de entender qué es lo que hace
@@ -69,6 +71,6 @@ python3 server1.py
 TODO
 
 
-https://docs.python.org/3/library/http.server.html#module-http.server
+
 
 [PNE: Http protocol](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/wiki/HTTP-Protocol)
