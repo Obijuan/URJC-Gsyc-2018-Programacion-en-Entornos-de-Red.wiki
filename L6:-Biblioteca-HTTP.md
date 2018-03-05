@@ -155,4 +155,14 @@ python3 server2.py
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-04.png)
 
-[PNE: Http protocol](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/wiki/HTTP-Protocol)
+## Ejercicio 5: Server3.py
+
+Modificar el servidor 2 para que se pueda acceder a **3 recursos diferente**: Al acceder a "/" devolverá la página **green.html**, al hacerlo a **/blue** devolverá la "blue.html" y con cualquier otro nos devolverá "pink.html"
+
+## Ejercicio 6: (Opcional) Servidor avanzado
+
+Este ejercicio es opcional, y sólo para aquellos que habiendo acabado los anteriores, quieran seguir profundizando
+
+* Implementar un **servidor web** usando la biblioteca **http** que nos devuelva la **lista completa de ficheros del directorio actual** al acceder al recurso "/", y que nos devuelva cada uno de los **ficheros solicitados**. Si el recurso es el fichero.html, devolverá ese fichero. Si el recurso solicitado no se encuentra, se enviará un mensaje de respuesta de error (código 400)
+
+
