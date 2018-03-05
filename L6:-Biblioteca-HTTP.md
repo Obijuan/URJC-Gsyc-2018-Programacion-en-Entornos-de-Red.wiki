@@ -217,4 +217,13 @@ python3 server4.py
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-05.png)
 
 * Al introducir los datos y pinchar en **Enviar**, se invoca al método POST y los datos se mostrarán por la **consola del servidor**
+```
+serving at port 8000
+127.0.0.1 - - [05/Mar/2018 12:52:13] "POST / HTTP/1.1" 200 -
+Datos recibidos en servidor: nombre=Obijuan&edad=85
+```
+* En el **navegador** nos aparecerá esta información:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-06.png)
+
 
