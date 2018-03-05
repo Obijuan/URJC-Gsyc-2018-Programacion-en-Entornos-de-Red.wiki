@@ -212,5 +212,9 @@ Modificar el servidor **server3.py** para que procese las **peticiones POST**
 python3 server4.py
 ```
 * Bajar el fichero html de prueba: [form.html](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/Download/form.html)
-* Abrir el navegador y visualizar en **local** el fichero **form.html** (abrirlo desde el gestor de ficheros haciendo doble click)
+* Abrir el navegador y visualizar en **local** el fichero **form.html** (abrirlo desde el gestor de ficheros haciendo doble click). Nos aparecerá un formulario como este:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-05.png)
+
+* Al introducir los datos y pinchar en **Enviar**, se invoca al método POST y los datos se mostrarán por la **consola del servidor**
 
