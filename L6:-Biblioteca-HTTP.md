@@ -3,6 +3,9 @@
 * [Servidor web de la biblioteca HTTP](#servidor-web-de-la-biblioteca-http)  
   * [Ejercicio 1: Lanzar servidor y ponerlo en marcha](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP#ejercicio-1-lanzar-servidor-y-ponerlo-en-marcha)
   * [Ejercicio 2: Conectarse a los servidores de otros compañeros](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP#ejercicio-2-conectarse-a-los-servidores-de-otros-compa%C3%B1eros)
+* [Servidor 1: Manejador de la biblioteca HTTP](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP#servidor-1-manejador-de-la-biblioteca-http)
+  * [Ejercicio 3: server1.py](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP#ejercicio-3-server1py)
+* [Servidor 2: Usando nuestro propio manejador](#servidor-2-usando-nuestro-propio-manejador)
 
 # Introducción
 
