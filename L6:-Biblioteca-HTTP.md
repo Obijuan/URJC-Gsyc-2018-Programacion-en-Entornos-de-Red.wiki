@@ -2,9 +2,11 @@
 
 Python incluye la [biblioteca HTTP](https://docs.python.org/3/library/http.html) para implementar **servidores web**, y **clientes**, más fácilmente. En la práctica anterior hicimos un [servidor web usando directamente sockets](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L5:-Sockets.-Servidor-web-mejorado). En esta practicaremos haciendo servidores con esta biblioteca
 
-# Ejercicio 1: Servidor web de la biblioteca HTTP
+# Servidor web de la biblioteca HTTP
 
-La biblioteca HTTP incluye un **ejemplo de servidor web**. En este ejercicio lo lanzaremos y lo configuraremos para servir páginas
+La biblioteca HTTP incluye un **ejemplo de servidor web**. Lo lanzaremos y lo configuraremos para servir páginas
+
+## Ejercicio 1: Lanzar servidor y ponerlo en marcha
 
 * Crear un directorio nuevo que se llame **server_web**
 * Copiar en él las páginas web que queremos servidor. Aquí hay tres de ejemplo: [green.html](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/Download/green.html), [blue.html](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/Download/blue.html), [pink.html](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/Download/pink.html)
@@ -23,6 +25,11 @@ Si pinchamos por ejemplo en la página **pink.html**, nos aparecerá esto
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-02.png)
 
+## Ejercicio 2: Conectarse a los servidores de otros compañeros
+
+Modificar las páginas HTML, o añadir nuevas y conectarse a los servidores web de nuestros compañeros de la misma fila
+
+# ddd
 
 TODO
 
