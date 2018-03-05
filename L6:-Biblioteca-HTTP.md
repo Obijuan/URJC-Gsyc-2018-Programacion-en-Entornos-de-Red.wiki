@@ -140,8 +140,12 @@ with socketserver.TCPServer(("", PORT), Handler) as httpd:
 
 print("")
 print("Servidor parado")
-
 ```
 
+* Grabarlo en el fichero **server2.py**
+* Lanzarlo y probarlo
+```bash
+python3 server2.py 
+```
 
 [PNE: Http protocol](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/wiki/HTTP-Protocol)
