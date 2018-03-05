@@ -6,6 +6,12 @@
 * [Servidor 1: Manejador de la biblioteca HTTP](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP#servidor-1-manejador-de-la-biblioteca-http)
   * [Ejercicio 3: server1.py](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP#ejercicio-3-server1py)
 * [Servidor 2: Usando nuestro propio manejador](#servidor-2-usando-nuestro-propio-manejador)
+  * [Ejercicio 4: Server2.py](#ejercicio-4-server2py)
+  * [Ejercicio 5: Server3.py](#ejercicio-5-server3py)
+  * [Ejercicio 6: (Opcional) Servidor avanzado](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP#ejercicio-6-opcional-servidor-avanzado)
+* [Servidor 4: Envío con POST](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP#servidor-4-env%C3%ADo-con-post)
+  * [Ejercicio 7](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP#ejercicio-7)
+  * [Ejercicio 8: Para practicar más](#ejercicio-8-para-practicar-m%C3%A1s)
 
 # Introducción
 
