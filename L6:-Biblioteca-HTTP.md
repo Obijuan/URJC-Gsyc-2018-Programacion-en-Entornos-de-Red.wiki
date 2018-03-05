@@ -29,7 +29,30 @@ Si pinchamos por ejemplo en la página **pink.html**, nos aparecerá esto
 
 Modificar las páginas HTML, o añadir nuevas y conectarse a los servidores web de nuestros compañeros de la misma fila
 
-# ddd
+# Servidor 1: Manejador de la biblioteca HTTP
+
+Empezaremos a hacer nuestro **servidor web con código en python**. En esta primera versión, usaremos el propio **manejador que incorpora la biblioteca HTTP**. Será un servidor igual que el que hemos probado en el ejercicio 1, pero escrito en python
+
+```python
+import http.server
+import socketserver
+
+# -- Puerto donde lanzar el servidor
+PORT = 8000
+
+# -- Establecer como manejador el propio de la biblioteca http
+# -- Es el objeto que se invocará cuando haya peticiones web
+Handler = http.server.SimpleHTTPRequestHandler
+
+# Bucle principal. Esperar conexiones web y atenderlas
+with socketserver.TCPServer(("", PORT), Handler) as httpd:
+    print("serving at port", PORT)
+
+    # Entrar en el bucle principal
+    # Las peticiones se atienden desde el manejador
+    httpd.serve_forever()
+
+```
 
 TODO
 
