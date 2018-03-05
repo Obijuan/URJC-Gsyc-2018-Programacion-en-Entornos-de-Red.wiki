@@ -201,3 +201,16 @@ El servidor es el mismo que los anteriores, pero ahora añadidos el método **do
         self.wfile.write(bytes(message, "utf8"))
         return
 ```
+## Ejercicio 7
+
+Modificar el servidor **server3.py** para que procese las **peticiones POST**
+
+* Añadir al server3.py el código anterior para procesar las **peticiones POST**
+* Guardarlo como **server4.py**
+* Lanzarlo
+```bash
+python3 server4.py
+```
+* Bajar el fichero html de prueba: [form.html](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/Download/form.html)
+* Abrir el navegador y visualizar en **local** el fichero **form.html** (abrirlo desde el gestor de ficheros haciendo doble click)
+
