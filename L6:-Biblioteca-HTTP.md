@@ -143,9 +143,16 @@ print("Servidor parado")
 ```
 
 * Grabarlo en el fichero **server2.py**
-* Lanzarlo y probarlo
+* Lanzarlo
 ```bash
 python3 server2.py 
 ```
+* Abrir el navegador y observar lo que nos devuelve el servidor:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-03.png)
+
+* Solicitar un recurso diferente, y comprobar lo que nos devuelve el servidor:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-04.png)
 
 [PNE: Http protocol](https://github.com/Obijuan/URJC-Gsyc-2018-PNE-Programming-in-network-environment/wiki/HTTP-Protocol)
