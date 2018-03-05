@@ -12,8 +12,9 @@ La biblioteca HTTP incluye un **ejemplo de servidor web**. En este ejercicio lo 
 ```bash
 $ python -m http.server 8000
 Serving HTTP on 0.0.0.0 port 8000 (http://0.0.0.0:8000/) ...
-
 ```
+* Abrir el navegador y conectarse a la URL: **http://0.0.0.0:8000/** Sería equivalente usar **localhost:8000** así como nuestra dirección IP y el puerto 8000:  **IP:8000**
+
 
 TODO
 
