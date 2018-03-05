@@ -226,4 +226,6 @@ Datos recibidos en servidor: nombre=Obijuan&edad=85
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-06.png)
 
+## Ejercicio 8: Para practicar más
 
+* Se propone como ejercicio hacer un servidor web de acceso a una base de datos (ficticia) de medicamentos. Al solicitar su recurso raiz ("/") devolverá un formulario donde se piden dos campos: el **nombre del medicamento** y el **laboratorio fabricante**. El servidor una página con información sobre ese medicamento (ficticia). En la página de respuesta deben figurar el nombre del medicamento solicitado y del laboratorio
