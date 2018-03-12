@@ -4,6 +4,7 @@
   * [Ejercicio 2: Crea el repositorio PER2018](#ejercicio-2-crea-el-repositorio-per2018)
   * [Ejercicio 3: Modifica el README](#ejercicio-3-modifica-el-readme)
   * [Ejercicio 4: Crea el directorio L7-practicas](#ejercicio-4-crea-el-directorio-l7-practicas)
+  * [Ejercicio 5: Sube a Github el servidor web de la sesión anterior]
 
 # Introducción
 
@@ -76,6 +77,12 @@ Los **ficheros de texto** se pueden **editar** directamente desde la **web de gi
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-10.gif)
 
 * Terminamos pinchando en el botón de **Commit New File**
+
+# Ejercicio 5: Sube a Github el servidor web de la sesión anterior 
+
+* En la [sesión de laboratorio L6](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP) hicimos varios servidores web. **Sube a tu github** el realizado en el ejericico 5 (**server3.py**), y las páginas HTML usadas
+
+
 
 # HTTP.client
 
