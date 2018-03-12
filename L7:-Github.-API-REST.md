@@ -7,6 +7,7 @@
   * [Ejercicio 5: Sube a Github el servidor web de la sesión anterior](#ejercicio-5-sube-a-github-el-servidor-web-de-la-sesi%C3%B3n-anterior)
 * [Biblioteca HTTP.client](#biblioteca-httpclient)
   * [Ejercicio 6: Cliente con HTTP.client](#ejercicio-6-cliente-con-httpclient) 
+  * [Ejercicio 7: Servidor de ficheros JSON](#ejercicio-7-servidor-de-ficheros-json)
 
 # Introducción
 
