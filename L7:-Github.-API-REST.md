@@ -56,4 +56,11 @@ Los **ficheros de texto** se pueden **editar** directamente desde la **web de gi
 
 **NOTA**: Github utiliza un **lenguaje de marcado** muy sencillo, denominado [Markdown](https://guides.github.com/features/mastering-markdown/). Esto permite crear resaltados, poner imágenes, añadir títulos en nuestros ficheros de texto (es como una especie de HTML muy muy sencillo)
 
+* **Guarda** los cambios. Pincha en el botón verde **Commit changes**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-07.png)
+
+* **Observa** tu fichero en el repo. Podrás ver el nuevo texto introducido
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-08.png)
 
