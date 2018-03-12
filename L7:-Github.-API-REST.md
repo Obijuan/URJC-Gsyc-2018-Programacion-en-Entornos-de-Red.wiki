@@ -31,3 +31,7 @@ Nos aparece una nueva página donde **introduciremos los datos** que nos piden:
 * **Marcar** la opción que dice **Initialize this repository with a README** (Inicializar este repositorio con un LEEME) 
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-03.png)
+
+Pinchamos en el **botón verde** de **Create Repository** (Crear repositorio). Se crea el nuevo repositorio y nos aparece la página principal de este repo
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-04.png)
