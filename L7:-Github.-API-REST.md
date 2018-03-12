@@ -70,4 +70,6 @@ Los **ficheros de texto** se pueden **editar** directamente desde la **web de gi
 
 **Github sólo trabaja con ficheros**. No existe el concepto **directorio vacio**. Un directorio siempre tiene que **contener un fichero**. Por ello, para crear el directorio lo que hacemos es crear un **fichero vacío** (empty)
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-10.gif)
 
+* Terminamos pinchando en el botón de **Commit changes**
