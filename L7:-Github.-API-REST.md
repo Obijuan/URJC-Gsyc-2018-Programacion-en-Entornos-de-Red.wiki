@@ -90,7 +90,7 @@ En esta **animación** se muestra **cómo se sube** el fichero server3.py
 
 # Biblioteca HTTP.client
 
-La biblioteca HTTP.client nos permite implementar **clientes web** de manera muy sencilla. Aquí hay **un ejemplo** de un cliente que realiza una petición de tipo **GET**, del recurso raiz: "/"
+La **biblioteca HTTP.client** nos permite implementar **clientes web** de manera muy sencilla. Aquí hay **un ejemplo** de un cliente que realiza una petición de tipo **GET**, del recurso raiz: "/"
 
 ```python
 # -- Ejemplo de cliente web que usa la biblioteca http.client
