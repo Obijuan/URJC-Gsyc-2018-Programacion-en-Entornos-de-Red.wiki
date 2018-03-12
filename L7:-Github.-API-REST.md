@@ -141,7 +141,7 @@ print(data1)
 
 * Modificar el servidor para que envíe cualquier fichero .json que se le pida. El recurso se interpretará como el fichero json a enviar (Ojo con el "/" inicial, habrá que eliminarlo). El "**content type**" para json es "**application/json**"
 
-* Crear un par de ficheros .json. Usar como cliente el navegador para comprobar que se están recibiendo correctamente los ficheros pedidoshttps://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L7:-Github.-API-REST
+* Crear un par de ficheros .json. Usar como cliente el navegador para comprobar que se están recibiendo correctamente los ficheros pedidos
 
 ## Ejercicio 8: Cliente de ficheros .json
 
