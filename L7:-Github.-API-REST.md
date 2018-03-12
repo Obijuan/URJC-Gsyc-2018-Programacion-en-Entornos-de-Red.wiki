@@ -14,4 +14,10 @@ Ha llegado el momento de **crearnos una cuenta** y **subir el código** a [Githu
 
 ## Ejercicio 2: Crea el repositorio PER2018
 
+Lo siguiente es crear un repositorio donde irás subiendo las prácticas. Ve primero a tu **página principal de github**, cya URL será de al forma **https://github.com/Tu-usuario-github**.  En ella te aparecerá información sobre tu actividad y los repositorios que tienes. La página que me aparece a mí es:
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-01.png)
+
+Como todavía no tienes creado ningún repositorio ni tienes actividad, te aparecerá la mayoría de las cosas en blanco
+
 
