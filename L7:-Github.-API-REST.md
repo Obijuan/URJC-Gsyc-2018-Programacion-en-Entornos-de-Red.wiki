@@ -7,6 +7,8 @@
 
 # Introducción
 
+TODO
+
 # Nuestra cuenta en Github
 
 En la [sesión 1 del laboratorio](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/tree/master/L1) usamos un **notebook de Jupyter** para presentar los conceptos de los **repositorios de código**. Jugamos un poco con [Github](https://github.com/) y [Gitlab](https://about.gitlab.com/), que son los más relevantes actualmente
