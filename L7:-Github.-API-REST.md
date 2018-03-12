@@ -89,3 +89,38 @@ En esta **animación** se muestra **cómo se sube** el fichero server3.py
 
 # HTTP.client
 
+La biblioteca HTTP.client nos permite implementar **clientes web** de manera muy sencilla. Aquí hay **un ejemplo** de un cliente que realiza una petición de tipo **GET**, del recurso raiz: "/"
+
+```python
+# -- Ejemplo de cliente web que usa la biblioteca http.client
+import http.client
+
+PORT = 8001
+
+# Conectarse con el servidor
+conn = http.client.HTTPConnection('localhost', PORT)
+
+# -- Enviar un mensaje de solicitud (Verbo: GET), Recurso: Raiz
+conn.request("GET", "/")
+
+# -- Leer el mensaje de respuesta recibido del servidor
+r1 = conn.getresponse()
+
+# -- Imprimir la linea de estado de la respuesta
+print(r1.status, r1.reason)
+
+# -- Leer el contenido de la respuesta y converirlo a una cadena
+data1 = r1.read().decode("utf-8")
+
+# -- Imprimir el fichero html recibido
+print(data1)
+```
+## Ejercicio 6: Cliente con http.client
+
+* **Estudia** el código del cliente http.client para asegurarte de que lo comprendes
+
+* **Lanza** en un terminal el **server3**. Si no lo tines hecho, o no te funciona, puedes usar este: [server3.py](https://raw.githubusercontent.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/master/wiki/L6/Download/server3.py)
+
+* **Lanza el cliente** en otro terminal y comprueba que recibe el fichero green.html (aparecerá el código html en la pantalla)
+
+* **Modifica** el recurso solicitado para asegurarte que lo recibe (/blue, /otracosa...)
