@@ -132,7 +132,7 @@ print(data1)
 
 ## Ejercicio 7: Servidor de ficheros json
 
-* Modificar el servidor para que envíe cualquier fichero .json que se le pida. El recurso se interpretará como el fichero json a enviar (Ojo con el "/" inicial, habrá que eliminarlo)
+* Modificar el servidor para que envíe cualquier fichero .json que se le pida. El recurso se interpretará como el fichero json a enviar (Ojo con el "/" inicial, habrá que eliminarlo). El "**content type**" para json es "**application/json**"
 
 * Crear un par de ficheros .json. Usar como cliente el navegador para comprobar que se están recibiendo correctamente los ficheros pedidoshttps://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L7:-Github.-API-REST
 
@@ -161,4 +161,17 @@ Una de las interfaces más usadas se llama API REST, y se basa en la solicitud d
 
 ## API REST de Github
 
+* Aquí puedes acceder a la información de la [API REST de github](https://developer.github.com/v3/)
+* Cada web tiene su propia API diferente
+* Tienen la ventaja de que se pueden lanzar consultas directamente desde el navegador. Esto ayuda mucho a la hora de desarrollar las aplicaciones clientes
+* A la API REST de github se accede mediante esta URL: [api.github.com](api.github.com)
+* Y luego se indica el recurso al que se quiere acceder. Por ejemplo, para leer todos los repositorios que tiene el usuario Obijuan, el recurso sería: /users/Obijuan/repos
+* Directamente en el navegador escribiríamos:
+
+```
+https://api.github.com/users/Obijuan/repos
+```
+
+
+## API REST de OpenFDA
 
