@@ -172,6 +172,51 @@ Una de las interfaces más usadas se llama API REST, y se basa en la solicitud d
 https://api.github.com/users/Obijuan/repos
 ```
 
+* Esto se corresponde con la siguiente **solicitud HTTP** sobre el servidor **api.github.com:**
+
+```
+GET /users/Obijuan/repos 
+```
+
+### Ejercicio 10: Leyendo los repositorios de un usuario
+
+El siguiente código es un ejemplo que usa la **biblioteca http.client** para leer todos los repositorios del usuario Obijuan de github. Luego se accede a la información del **primer repositorio** y se localiza a su creador
+
+```python
+import http.client
+import json
+
+headers = {'User-Agent': 'http-client'}
+
+conn = http.client.HTTPSConnection("api.github.com")
+conn.request("GET", "/users/Obijuan/repos", None, headers)
+r1 = conn.getresponse()
+print(r1.status, r1.reason)
+repos_raw = r1.read().decode("utf-8")
+conn.close()
+
+repos = json.loads(repos_raw)
+
+repo = repos[0]
+print("The owner of the first repository is", repo['owner']['login'])
+```
+
+* Prueba este cliente. Cambia el nombre del usuario por el tuyo de github
+
+### Ejercicio 11: Obtén el número de commits del tu primer repo
+
+* Modifica el cliente anterior para imprimir en pantalla el número de commits realizados sobre tu primer repositorio en github  (Ayuda: [Busca en la API de google](https://developer.github.com/v3/repos/commits/))
 
 ## API REST de OpenFDA
+
+La [FDA](https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos) es la administración de alimentos y medicamentos de Estados Unidos, una entidad que regula todos los alimentos, cosméticos y medicinas. Tienen una **base de datos** de todos ellos, accesible a través del proyecto [OpenFDA](https://open.fda.gov/)
+
+El acceso a esta información se hace a través de una API REST, cuya documentación [se encuentra en este enlace rest](https://open.fda.gov/api/)
+
+Esta **base de datos** la utilizaremos hasta el final del curso, y la tendréis que usar en vuestro **proyecto final**
+
+### Ejercicio 12: Obtener un medicamento y el nombre del fabricante
+
+* Reto: Con lo que ya sabes, ¿Serías capas de obtener de esta URL [https://api.fda.gov/drug/label.json](https://api.fda.gov/drug/label.json) el identificador del medicamento/producto (id), su propósito y el fabricante? 
+
 
