@@ -12,7 +12,7 @@
   * [Ejercicio 9: Cliente que procese ficheros JSON](#ejercicio-9-cliente-que-procese-ficheros-json)
 * [API REST](#api-rest)
   * [Api rest de Github](#api-rest-de-github)
-    * [Ejercicio 10: Leyendo los repositorios de un usuario](h#ejercicio-10-leyendo-los-repositorios-de-un-usuario)
+    * [Ejercicio 10: Leyendo los repositorios de un usuario](#ejercicio-10-leyendo-los-repositorios-de-un-usuario)
 
 
 # Introducción
