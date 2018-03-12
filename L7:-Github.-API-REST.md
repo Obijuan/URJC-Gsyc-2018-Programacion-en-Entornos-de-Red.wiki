@@ -1,6 +1,6 @@
 * [Introducción](#introducci%C3%B3n)
 * [Nuestra cuenta en Github](#nuestra-cuenta-en-github)
-  * [Ejercicio 1: Creéte una cuenta en Github](#ejercicio-1-create-una-cuenta-en-github)
+  * [Ejercicio 1: Créate una cuenta en Github](#ejercicio-1-create-una-cuenta-en-github)
   * [Ejercicio 2: Crea el repositorio PER2018](#ejercicio-2-crea-el-repositorio-per2018)
   * [Ejercicio 3: Modifica el README](#ejercicio-3-modifica-el-readme)
   * [Ejercicio 4: Crea el directorio L7-practicas](#ejercicio-4-crea-el-directorio-l7-practicas)
