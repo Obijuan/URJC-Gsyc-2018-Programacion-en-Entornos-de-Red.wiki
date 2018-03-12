@@ -126,3 +126,26 @@ print(data1)
 * **Lanza el cliente** en otro terminal y comprueba que recibe el fichero green.html (aparecerá el código html en la pantalla)
 
 * **Modifica** el recurso solicitado para asegurarte que lo recibe (/blue, /otracosa...)
+
+## Ejercicio 7: Servidor de ficheros json
+
+* Modificar el servidor para que envíe cualquier fichero .json que se le pida. El recurso se interpretará como el fichero json a enviar (Ojo con el "/" inicial, habrá que eliminarlo)
+
+* Crear un par de ficheros .json. Usar como cliente el navegador para comprobar que se están recibiendo correctamente los ficheros pedidos
+
+## Ejercicio 8: Cliente de ficheros .json
+
+* Implementar un cliente que solicite estos ficheros .json. Se usará con el servidor del ejercicio 7, pero en vez del navegador, se usará nuestro propio cliente
+
+## Ejercicio 9: Cliente que procese ficheros .json
+
+* Crear un fichero .json que contenga la **información de una asignatura de vuestro grado**. Los campos que tendrá son:
+  * **Nombre de la asignatura**
+  * **Curso**
+  * **Nombre de la titulación** a la que pertenece la asignatura
+  * Una lista de los **temas de la asignatura**. Cada tema tendrá los siguientes campos:
+    * **Numero de tema**
+    * **Titulo del tema**
+    * **Número de horas** de clase que llevará cada tema (Inventaros los valores)
+
+* Hacer un **cliente** que solicite este fichero al servidor, y que lo procese: Deberá leer la información del fichero y sacar una **ficha** impresa por pantalla, con los campos y sus valores. Al final de la ficha deberá indicar el **número de temas** así como el **número total de horas** (sumará las horas de todos los temas)
