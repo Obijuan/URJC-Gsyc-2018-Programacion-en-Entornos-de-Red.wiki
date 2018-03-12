@@ -20,4 +20,6 @@ Lo siguiente es crear un repositorio donde irás subiendo las prácticas. Ve pri
 
 Como todavía no tienes creado ningún repositorio ni tienes actividad, te aparecerá la mayoría de las cosas en blanco
 
+Entra en la pestaña que pone **Repositories** y pulsa el **botón verde** de la esquina superior derecha que dice: **NEW**
+
 
