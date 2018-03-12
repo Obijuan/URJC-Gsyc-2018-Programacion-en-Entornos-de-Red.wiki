@@ -22,4 +22,12 @@ Como todavía no tienes creado ningún repositorio ni tienes actividad, te apare
 
 Entra en la pestaña que pone **Repositories** y pulsa el **botón verde** de la esquina superior derecha que dice: **NEW**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-02.png)
 
+Nos aparece una nueva página donde **introduciremos los datos** que nos piden:
+
+* **Repository name** (Nombre del repositorio): PER2018
+* **Description** (Descripción): Mis prácticas de Programación en Entornos de Red de 1º de Ingeniería Biomédica de la URJC
+* **Marcar** la opción que dice **Initialize this repository with a README** (Inicializar este repositorio con un LEEME) 
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-03.png)
