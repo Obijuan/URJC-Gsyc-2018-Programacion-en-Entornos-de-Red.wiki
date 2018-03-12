@@ -35,3 +35,10 @@ Nos aparece una nueva página donde **introduciremos los datos** que nos piden:
 Pinchamos en el **botón verde** de **Create Repository** (Crear repositorio). Se crea el nuevo repositorio y nos aparece la página principal de este repo. De momento sólo contiene el fichero **README.md**, que es el que se visualiza en la parte inferior (Los ficheros REAME.md se muestran automáticamente al final de la página. Son los que se usan para la documentación de nuestro proyecto)
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-04.png)
+
+## Ejercicio 3: Modifica el README
+
+Los **ficheros de texto** se pueden **editar** directamente desde la **web de github**. Como ejercicio, editaremos el ficheros README. 
+
+* Pinchar en el nombre del fichero README.md
+
