@@ -64,3 +64,10 @@ Los **ficheros de texto** se pueden **editar** directamente desde la **web de gi
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-08.png)
 
+## Ejercicio 4: Crea el directorio L7-practicas
+
+* Crea el directorio **L7-practicas** dentro del repositorio PER2018, donde **entregarás** los ficheros de prácticas hechos en la sesión de 7 de hoy
+
+**Github sólo trabaja con ficheros**. No existe el concepto **directorio vacio**. Un directorio siempre tiene que **contener un fichero**. Por ello, para crear el directorio lo que hacemos es crear un **fichero vacío** (empty)
+
+
