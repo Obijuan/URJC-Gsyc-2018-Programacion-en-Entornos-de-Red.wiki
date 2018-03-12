@@ -5,6 +5,7 @@
   * [Ejercicio 3: Modifica el README](#ejercicio-3-modifica-el-readme)
   * [Ejercicio 4: Crea el directorio L7-practicas](#ejercicio-4-crea-el-directorio-l7-practicas)
   * [Ejercicio 5: Sube a Github el servidor web de la sesión anterior](#ejercicio-5-sube-a-github-el-servidor-web-de-la-sesi%C3%B3n-anterior)
+* [Biblioteca HTTP.client](#httpclient)
 
 # Introducción
 
@@ -87,7 +88,7 @@ En esta **animación** se muestra **cómo se sube** el fichero server3.py
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-11.gif)
 
 
-# HTTP.client
+# Biblioteca HTTP.client
 
 La biblioteca HTTP.client nos permite implementar **clientes web** de manera muy sencilla. Aquí hay **un ejemplo** de un cliente que realiza una petición de tipo **GET**, del recurso raiz: "/"
 
