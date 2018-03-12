@@ -13,7 +13,7 @@
 
 # Introducción
 
-TODO
+En esta práctica aprenderemos a manejar github, haremos clientes web usando la biblioteca HTTP.client y practicaremos con ficheros JSON y la API REST
 
 # Nuestra cuenta en Github
 
