@@ -15,7 +15,7 @@
     * [Ejercicio 10: Leyendo los repositorios de un usuario](#ejercicio-10-leyendo-los-repositorios-de-un-usuario)
     * [Ejercicio 11: Obtención del número de commits de tu primer repo](#ejercicio-11-obt%C3%A9n-el-n%C3%BAmero-de-commits-del-tu-primer-repo)
 * [API REST de OpenFDA](#api-rest-de-openfda)
-
+  * [Ejercicio 12: Obtener un medicamento y el nombre del fabricante](#ejercicio-12-obtener-un-medicamento-y-el-nombre-del-fabricante)
 
 
 # Introducción
