@@ -1,5 +1,6 @@
 * [Introducción](#introducci%C3%B3n)
 * [Nuestra cuenta en Github](#nuestra-cuenta-en-github)
+  * [Ejercicio 1: Create una cuenta en Github](#ejercicio-1-create-una-cuenta-en-github)
 
 # Introducción
 
