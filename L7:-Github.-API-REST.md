@@ -82,6 +82,9 @@ Los **ficheros de texto** se pueden **editar** directamente desde la **web de gi
 
 * En la [sesión de laboratorio L6](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP) hicimos varios servidores web. **Sube a tu github** el realizado en el ejericico 5 (**server3.py**), y las páginas HTML usadas
 
+En esta **animación** se muestra **cómo se sube** el fichero server3.py
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-11.gif)
 
 
 # HTTP.client
