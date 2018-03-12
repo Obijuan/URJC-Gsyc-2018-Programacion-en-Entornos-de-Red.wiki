@@ -40,5 +40,14 @@ Pinchamos en el **botón verde** de **Create Repository** (Crear repositorio). S
 
 Los **ficheros de texto** se pueden **editar** directamente desde la **web de github**. Como ejercicio, editaremos el ficheros README. 
 
-* Pinchar en el nombre del fichero README.md
+* **Pincha** en el nombre del fichero README.md
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-05.png)
+
+* **Edita** el fichero. Pincha en el botón de edit de la parte derecha. **Introduce** el texto que quieras
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L7/pant-06.png)
+
+**NOTA**: Github utiliza un **lenguaje de marcado** muy sencillo, denominado [Markdown](https://guides.github.com/features/mastering-markdown/). Esto permite crear resaltados, poner imágenes, añadir títulos en nuestros ficheros de texto (es como una especie de HTML muy muy sencillo)
+
 
