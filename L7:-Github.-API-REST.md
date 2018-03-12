@@ -134,7 +134,7 @@ print(data1)
 
 * Modificar el servidor para que envíe cualquier fichero .json que se le pida. El recurso se interpretará como el fichero json a enviar (Ojo con el "/" inicial, habrá que eliminarlo)
 
-* Crear un par de ficheros .json. Usar como cliente el navegador para comprobar que se están recibiendo correctamente los ficheros pedidos
+* Crear un par de ficheros .json. Usar como cliente el navegador para comprobar que se están recibiendo correctamente los ficheros pedidoshttps://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L7:-Github.-API-REST
 
 ## Ejercicio 8: Cliente de ficheros .json
 
@@ -152,3 +152,13 @@ print(data1)
     * **Número de horas** de clase que llevará cada tema (Inventaros los valores)
 
 * Hacer un **cliente** que solicite este fichero al servidor, y que lo procese: Deberá leer la información del fichero y sacar una **ficha** impresa por pantalla, con los campos y sus valores. Al final de la ficha deberá indicar el **número de temas** así como el **número total de horas** (sumará las horas de todos los temas)
+
+# API REST
+
+La mayoría de las webs, están pensadas para que las usemos los humanos. Nos conectamos a ellas y obtenemos información: google, github, google maps, openfda...  Sin embargo, muchas de ellas ofrecen una interfaz para que **aplicaciones clientes** puedan leer esta información directamente
+
+Una de las interfaces más usadas se llama API REST, y se basa en la solicitud de **ficheros .json**, que contiene la información que queremos. La implementación se realiza usando el **protocolo HTTP** (el mismo que el de la web)
+
+## API REST de Github
+
+
