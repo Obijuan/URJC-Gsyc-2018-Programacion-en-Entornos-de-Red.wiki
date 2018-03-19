@@ -6,6 +6,10 @@
   * [Ejecutando el programa](#ejecutando-el-programa)
   * [Depurador: Ejecución paso a paso](#depurador-ejecuci%C3%B3n-paso-a-paso)
   * [Subiendo cambios a github](#subiendo-los-cambios-a-github)
+* [OpenFDA](#openfda)
+* [Prácticas con OpenFDA](#pr%C3%A1cticas-con-openfda)
+* [Práctica 0](#pr%C3%A1ctica-0)
+
 
 # Introducción
 
