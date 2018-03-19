@@ -5,6 +5,7 @@
   * [Creando un programa desde cero](#creando-un-programa-desde-cero)
   * [Ejecutando el programa](#ejecutando-el-programa)
   * [Depurador: Ejecución paso a paso](#depurador-ejecuci%C3%B3n-paso-a-paso)
+  * [Subiendo cambios a github](#subiendo-los-cambios-a-github)
 
 # Introducción
 
