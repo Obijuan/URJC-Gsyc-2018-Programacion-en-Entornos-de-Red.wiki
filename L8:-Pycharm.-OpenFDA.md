@@ -117,6 +117,8 @@ Por último comprobamos desde el navegador que nuestro ficheros está en **nuest
 
 La [FDA](https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos) es la administración de alimentos y medicamentos de Estados Unidos, una entidad que regula todos los alimentos, cosméticos y medicinas. Tienen una **base de datos** de todos ellos, accesible a través del proyecto [OpenFDA](https://open.fda.gov/)
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-12.png)
+
 El acceso a esta información se hace a través de una API REST, cuya documentación [se encuentra en este enlace rest](https://open.fda.gov/api/)
 
 Esta **base de datos** la utilizaremos hasta el final del curso, y la tendréis que usar en vuestro **proyecto final**
@@ -126,6 +128,13 @@ Esta **base de datos** la utilizaremos hasta el final del curso, y la tendréis 
 Para el **proyecto final de la asignatura**, haremos un programa que obtenga información de **OpenFDA**. Para aprender haremos las siguientes prácticas
 
 ## Práctica 0
+
+**Objetivo**: Crear la infraestructura de entrega de prácticas
+
+1. Crea un **repositorio nuevo** en tu cuenta de github llamado **openfda**  (Es importante que lo crees con este mismo nombre, con todo en minúsculas). Asegúrate también que lo creas con un fichero **README.md** por defecto
+2. Cierra el proyecto actual de pycharm (File/Close Project)
+3. Crea el **proyecto openfda** en pycharm, desde la opción de bajarlo de github
+4. Ya estamos listo para hacer el resto de prácticas
 
 ## Práctica 1 
 
