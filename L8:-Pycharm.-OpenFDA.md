@@ -54,6 +54,10 @@ En algún momento nos puede salir una ventana preguntándonos si queremos añadi
 
 ## Creando un programa desde cero
 
+Para aprender a manejar **pycharm**, crearemos un **programa desde cero**, dentro del proyecto que ya tenemos abierto (PERN2018). Para ello nos vamos al menú **File/new** y luego seleccionamos **Python file**. Escribirmos el nombre del fichero, por ejemplo **prueba1** y pinchamos en **OK**. Nos preguntará si queremos añadirlo al repositorio. Le decimos que **YES**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-07.gif)
+
 # OpenFDA
 
 # Prácticas con OpenFDA
