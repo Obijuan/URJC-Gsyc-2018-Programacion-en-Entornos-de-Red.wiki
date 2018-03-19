@@ -13,3 +13,6 @@
 [L6: Biblioteca HTTP](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L6:-Biblioteca-HTTP)
 
 [L7: Github. Api REST](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L7:-Github.-API-REST)
+
+[L8: Pycharm. OpenFDA](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L8:-Pycharm.-OpenFDA)
+
