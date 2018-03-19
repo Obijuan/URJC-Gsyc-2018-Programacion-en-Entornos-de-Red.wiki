@@ -24,6 +24,7 @@ Crearemos nuestro primer proyecto bajándolo de **github**
 
 ## Bajando nuestro proyecto de github
 
+Vamos a crear un proyecto bajándolo desde github. En la sesión anterior ya teniamos creado el repositorio PER2018 con algunos programas en python creados y subidos
 
 
 # OpenFDA
