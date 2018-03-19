@@ -12,9 +12,11 @@ El Entorno de desarrollo pycharm es **libre y multiplataforma**, y [se puede des
 
 En los **laboratorios de Linux** de la URJC ya está instalado. Para arrancarlo ve a la esquina superior izquierda, pincha en el logo de ubuntu y escribe **pycharm**. Haz click en el icono para arrancarlo
 
+Si es la **primera vez que lo arrancas** desde tu cuenta, nos aparecerán más pantallas para configurarlo. Pinchamos en el botón de siguiente, como vemos en esta **animación**
+
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-02.gif)
 
-Si es la **primera vez** que lo arrancas y no tienes **ningún proyecto abierto**, nos aparecerá una ventana como esta:
+Al final nos aparecerá una **ventana** como esta
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-02.png)
 
