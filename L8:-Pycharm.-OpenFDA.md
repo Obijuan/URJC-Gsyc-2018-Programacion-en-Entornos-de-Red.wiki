@@ -10,11 +10,13 @@ En esta práctica aprenderemos a usar el entorno de desarrollo [pycharm](https:/
 
 # Prácticas con OpenFDA
 
+Para el **proyecto final de la asignatura**, haremos un programa que obtenga información de **OpenFDA**. Para aprender haremos las siguientes prácticas
+
 ## Práctica 1 
 
 **objetivo**: Tener un primer contacto con la API REST de OpenFDA. Aprender a bajar objetos de ella
 
-1. Crear la carpeta **openfda1** dentro del proyecto openfda que hemos creado con pycharm
+1. Crear la carpeta **openfda-1** dentro del proyecto openfda que hemos creado con pycharm
 2. **Programa 1**: Hacer un programa en python que obtenga una etiqueta de un producto/medicamento de esta URL: [https://api.fda.gov/drug/label.json](https://api.fda.gov/drug/label.json). Se debe extraer su identificador (id), el propósito del producto y el nombre del fabricante, e imprimirlo en la pantalla
 2. Tratar de encontrar el medicamento en google usando su ID (Hacerlo manualmente)
 3. Subir el programa al repositorio openfda de vuestro github
@@ -24,9 +26,18 @@ En esta práctica aprenderemos a usar el entorno de desarrollo [pycharm](https:/
 
 **Objetivo**: Aprender a hacer peticiones con búsqueda en la API REST de OpenFDA (Drug product labeling API)
 
-1. Crear la carpeta **openfda2** dentro del proyecto openfda
+1. Crear la carpeta **openfda-2** dentro del proyecto openfda
 2. Lee la información disponible aquí:[https://open.fda.gov/api/](https://open.fda.gov/api/) sobre el funcionamiento de la API. Entiende cómo se hace para enviar peticiones de búsqueda en los campos
 3. Usando [https://api.fda.gov/drug/label.json](https://api.fda.gov/drug/label.json), realiza una búsqueda (manual) para encontrar todos los productos relacionados con las Aspirinas. Comprueba [https://en.wikipedia.org/wiki/Aspirin](https://en.wikipedia.org/wiki/Aspirin) para entender más información sobre las aspirinas   (Consejo: Comprueba el principio activo)
 4. Crea un programa en python, usando la consulta anterior, para imprimir los nombres de todos los fabricantes que producen aspirinas
 5. Sube el programa a github
 
+## Práctica 3
+
+* **Objetivo**: Enviar una solicitud desde nuestro cliente web a nuestro servidor web para obtener 10 medicamentos (que a su vez se obtendrán de OpenFDA)
+
+1. Crear el directorio openfda-3 dentro del proyecto openfda
+2. Crear un servidor web que responda a todas las peticiones del cliente enviando 10 medicamentos obtenidos de la API OpenFDA drugs labelling, y se las envíe al cliente web
+3. La respuesta debe ser un fichero HTML con el tag <ol> y los nombres de los 10 medicamentos
+4. Una vez terminado, súbelo a github desde pycharm
+5. Comprueba que todas las prácticas las has subido correctamente a github. Deben estar en repositorio github: **https://github.com/<username>/openfda**
