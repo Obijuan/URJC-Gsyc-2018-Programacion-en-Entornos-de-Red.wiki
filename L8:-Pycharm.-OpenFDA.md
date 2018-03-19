@@ -18,6 +18,12 @@ Si es la **primera vez** que lo arrancas y no tienes **ningún proyecto abierto*
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-02.png)
 
+Crearemos nuestro primer proyecto bajándolo de **github**
+
+## Bajando nuestro proyecto de github
+
+
+
 # OpenFDA
 
 # Prácticas con OpenFDA
