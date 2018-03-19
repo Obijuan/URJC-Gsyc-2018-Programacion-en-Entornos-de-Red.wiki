@@ -70,8 +70,15 @@ for i in range(5):
 
 ```
 
-Para ejecutarlo vamos a la opción **Run/Run**. El programa se ejecutará y en la consola podemos ver los mensajes que ha escrito
+Lo grabamos con **File/Save** o el atajo **Control-S**
 
+## Ejecutando el programa
+
+Para ejecutarlo vamos a la opción **Run/Run**. Seleccionamos que queremos ejecutar el programa **prueba1**. Comienza su ejecución. En la consola podemos ver los mensajes que ha escrito
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-08.gif)
+
+Las siguientes veces nos aparecerá directamente en el menú la opción **Run/Run 'prueba1'**. También tenemos acceso dando al **botón derecho** y marcando Run 'prueba1'
 
 
 # OpenFDA
