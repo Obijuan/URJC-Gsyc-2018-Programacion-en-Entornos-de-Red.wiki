@@ -26,6 +26,13 @@ Crearemos nuestro primer proyecto bajándolo de **github**
 
 Vamos a crear un proyecto **bajándolo desde github**. En [la sesión anterior](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L7:-Github.-API-REST#nuestra-cuenta-en-github) ya teniamos creado el **epositorio PER2018** con algunos programas en python creados y subidos. Si no lo tienes creado, sigue las instrucciones de [la sesión anterior](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L7:-Github.-API-REST#nuestra-cuenta-en-github) para ello. Es **muy importante** que tengas tu cuenta creada en github, y que nos **mandes tu usuario** en el foro del Aula virtual de la asignatura
 
+Desde la pantalla anterior de pycharm, pinchamos en la tercera opción **Checkout from version control**. Nos aparecerá otra pantalla donde **introducir las credenciales** para acceder a **nuestra cuenta de github**. Los pasos son:
+
+* Pinchamos en **Create API Token**
+* Introducimos nuestro **usuario** y **password** de **github**
+* Pinchamos en **Login**. Al cabo de unos segundos nos aparecerá la ventana anterior con unas **credenciales** obtenidas de github
+* Volvermos a pinchar en **Login**
+
 
 # OpenFDA
 
