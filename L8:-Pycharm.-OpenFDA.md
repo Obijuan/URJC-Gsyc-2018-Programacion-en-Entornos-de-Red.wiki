@@ -88,7 +88,17 @@ Las siguientes veces nos aparecerá directamente en el menú la opción **Run/Ru
 
 ## Depurador: Ejecución paso a paso
 
+Para encontrar problemas en un programa, usamos el **depurador**. Nos permite ir ejecutando el programa **instrucción a instrucción**, y viendo el valor de las variables.
+
+Lo primero que hacemos es establecer un **punto de ruptura** (Breakpoint): es la instrucción donde se parará el programa al llegar a ella. En nuestro ejemplo marcaremos la línea 5, que se corresponde con la primera instrucción print que está **dentro del bule**
+
+Luego arrancamos la depuración desde la opción del menú **Run/Debug** y seleccionamos el programa **prueba1** (Igual que al ejecutar). El programa arranca y en la consola podemos ver los mensajes enviados por las dos primeras instrucciones: "Mi primer programa en pycharm" y "Practiquemos con un bucle". El programa estará parado en la línea 5O. Observamos que  en la línea 4 aparece la variable i con el valor 0: significa que en este momento, i vale 0. 
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-09.gif)
+
 ## Subiendo los cambios a github
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-10.gif)
 
 # OpenFDA
 
