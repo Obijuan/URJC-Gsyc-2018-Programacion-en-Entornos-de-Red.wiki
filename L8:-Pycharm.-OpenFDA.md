@@ -8,7 +8,7 @@
   * [Subiendo cambios a github](#subiendo-los-cambios-a-github)
 * [OpenFDA](#openfda)
 * [Prácticas con OpenFDA](#pr%C3%A1cticas-con-openfda)
-* [Práctica 0](#pr%C3%A1ctica-0)
+  * [Práctica 0](#pr%C3%A1ctica-0)
 
 
 # Introducción
