@@ -46,6 +46,10 @@ Con esto ya estamos autenticados en github, y pycharm podrá acceder a nuestros 
 
 En la parte de la izquierda, **desplegamos la carpeta PER2018** y veremos los ficheros que tenemos en ella. Pinchamos en alguno de los **ficheros python**. Se nos **abrirá** en la derecha
 
+
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-05.png)
+
 # OpenFDA
 
 # Prácticas con OpenFDA
