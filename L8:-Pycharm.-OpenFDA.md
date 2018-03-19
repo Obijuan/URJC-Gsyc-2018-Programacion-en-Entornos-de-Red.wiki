@@ -58,6 +58,22 @@ Para aprender a manejar **pycharm**, crearemos un **programa desde cero**, dentr
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-07.gif)
 
+Escribimos este programa, que escribe mensajes en la **consola** y tiene un **bucle**
+
+```python
+print("Mi primer programa en pycharm")
+print("Practiquemos con un bucle")
+
+for i in range(5):
+    print("Linea: {}".format(i))
+    print("  Probando....")
+
+```
+
+Para ejecutarlo vamos a la opción **Run/Run**. El programa se ejecutará y en la consola podemos ver los mensajes que ha escrito
+
+
+
 # OpenFDA
 
 # Prácticas con OpenFDA
