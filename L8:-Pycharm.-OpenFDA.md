@@ -115,6 +115,12 @@ Por último comprobamos desde el navegador que nuestro ficheros está en **nuest
 
 # OpenFDA
 
+La [FDA](https://es.wikipedia.org/wiki/Administraci%C3%B3n_de_Alimentos_y_Medicamentos) es la administración de alimentos y medicamentos de Estados Unidos, una entidad que regula todos los alimentos, cosméticos y medicinas. Tienen una **base de datos** de todos ellos, accesible a través del proyecto [OpenFDA](https://open.fda.gov/)
+
+El acceso a esta información se hace a través de una API REST, cuya documentación [se encuentra en este enlace rest](https://open.fda.gov/api/)
+
+Esta **base de datos** la utilizaremos hasta el final del curso, y la tendréis que usar en vuestro **proyecto final**
+
 # Prácticas con OpenFDA
 
 Para el **proyecto final de la asignatura**, haremos un programa que obtenga información de **OpenFDA**. Para aprender haremos las siguientes prácticas
