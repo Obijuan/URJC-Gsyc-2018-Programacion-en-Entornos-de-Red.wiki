@@ -37,6 +37,15 @@ Desde la pantalla anterior de pycharm, pinchamos en la tercera opción **Checkou
 
 Con esto ya estamos autenticados en github, y pycharm podrá acceder a nuestros proyectos alojados allí. Ahora seleccionamos el repositorio que creamos en la sesion pasada: PER2018
 
+* Desplegamos la primera opción (github repository URL) y buscamos nuestro repositorio
+* Pinchamos en **Clone**. Se nos empieza a bajar el proyecto de github
+* Nos pregunta si queremos **abrir el proyecto**. Pinchamos en **YES**
+* Se abre pycharm. Nos aparece una ventana con consejos. Pinchamos en **Close**
+
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-04.gif)
+
+En la parte de la izquierda, **desplegamos la carpeta PER2018** y veremos los ficheros que tenemos en ella. Pinchamos en alguno de los **ficheros python**. Se nos **abrirá** en la derecha
+
 # OpenFDA
 
 # Prácticas con OpenFDA
