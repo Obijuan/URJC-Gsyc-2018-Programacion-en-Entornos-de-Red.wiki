@@ -108,7 +108,7 @@ Pinchando en el icono mostrado en la animación (Step Over), o pulsando la tecla
 
 ## Subiendo los cambios a github
 
-Ahora subiremos este nuevo fichero a nuestro repositorio de github. Observamos que su nombre, en la zona de la izquierda, tiene color verde. Esto significa que se ha modificado y no se han subido los cambios todavía. Para subir le le damos a la opción **VCS/Commit**. Escribimos un mensaaje explicando los cambios (esto es obligatorio). Desplegamos el **botón de Commit** y pinchamos en la opción **Commit and Push**. En la siguiente ventana pinchamos en **Push**. En unos segundos el fichero se subirá a github y nos aparecerá el mensaje indicando qué ha ocurrido. Si todo ha ido bien, pondrá: ***Push successful**
+Ahora subiremos este nuevo fichero a nuestro repositorio de github. Observamos que su nombre, en la zona de la izquierda, tiene color verde. Esto significa que se ha modificado y no se han subido los cambios todavía. Para subir le le damos a la opción **VCS/Commit**. Escribimos un mensaaje explicando los cambios (esto es obligatorio). Desplegamos el **botón de Commit** y pinchamos en la opción **Commit and Push**. En la siguiente ventana pinchamos en **Push**. En unos segundos el fichero se subirá a github y nos aparecerá el mensaje indicando qué ha ocurrido. Si todo ha ido bien, pondrá: **Push successful**
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-10.gif)
 
