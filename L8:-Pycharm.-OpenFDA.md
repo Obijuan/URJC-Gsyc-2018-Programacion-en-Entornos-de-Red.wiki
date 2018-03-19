@@ -33,6 +33,7 @@ Desde la pantalla anterior de pycharm, pinchamos en la tercera opción **Checkou
 * Pinchamos en **Login**. Al cabo de unos segundos nos aparecerá la ventana anterior con unas **credenciales** obtenidas de github
 * Volvermos a pinchar en **Login**
 
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-03.gif)
 
 # OpenFDA
 
