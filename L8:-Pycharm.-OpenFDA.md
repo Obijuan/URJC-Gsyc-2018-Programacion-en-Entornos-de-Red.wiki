@@ -80,12 +80,17 @@ Para ejecutarlo vamos a la opción **Run/Run**. Seleccionamos que queremos ejecu
 
 Las siguientes veces nos aparecerá directamente en el menú la opción **Run/Run 'prueba1'**. También tenemos acceso dando al **botón derecho** y marcando Run 'prueba1'
 
+## Depurador: Ejecución paso a paso
+
+## Subiendo los cambios a github
 
 # OpenFDA
 
 # Prácticas con OpenFDA
 
 Para el **proyecto final de la asignatura**, haremos un programa que obtenga información de **OpenFDA**. Para aprender haremos las siguientes prácticas
+
+## Práctica 0
 
 ## Práctica 1 
 
