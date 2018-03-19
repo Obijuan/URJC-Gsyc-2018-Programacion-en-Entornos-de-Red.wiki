@@ -35,6 +35,8 @@ Desde la pantalla anterior de pycharm, pinchamos en la tercera opción **Checkou
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-03.gif)
 
+Con esto ya estamos autenticados en github, y pycharm podrá acceder a nuestros proyectos alojados allí. Ahora seleccionamos el repositorio que creamos en la sesion pasada: PER2018
+
 # OpenFDA
 
 # Prácticas con OpenFDA
