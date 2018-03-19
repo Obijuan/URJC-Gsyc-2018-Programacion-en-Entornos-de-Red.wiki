@@ -9,6 +9,9 @@
 * [OpenFDA](#openfda)
 * [Prácticas con OpenFDA](#pr%C3%A1cticas-con-openfda)
   * [Práctica 0](#pr%C3%A1ctica-0)
+  * [Práctica 1](#pr%C3%A1ctica-1)
+  * [Práctica 2](#pr%C3%A1ctica-2)
+  * [Práctica 3](#pr%C3%A1ctica-3)
 
 
 # Introducción
