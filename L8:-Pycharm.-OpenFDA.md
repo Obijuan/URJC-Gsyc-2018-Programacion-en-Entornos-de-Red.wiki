@@ -96,7 +96,11 @@ Luego arrancamos la depuración desde la opción del menú **Run/Debug** y selec
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-09.gif)
 
+Pinchando en el icono mostrado en la animación (Step Over), o pulsando la tecla F8, ejecutamos la instrucción actual y luego se para nuevamente. Ahora nos aparece en la consola el siguiente mensaje: "Línea: 0" y el programa está parado en la linea 6. Dándole sucesivamente al F8, vamos ejecutando el resto de introcciones y vemos todo lo que va sucendiendo. Al terminar aparece el mensaje **process finished with exit code 0**
+
 ## Subiendo los cambios a github
+
+Ahora subiremos este nuevo fichero a nuestro repositorio de github. Observamos que su nombre, en la zona de la izquierda, tiene color verde. Esto significa que se ha modificado y no se han subido los cambios todavía. Para subir le le damos a la opción **VCS/Commit**
 
 ![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-10.gif)
 
