@@ -1,6 +1,10 @@
 * [Introducción](#introducci%C3%B3n)
 * [Pycharm](#pycharm)
   * [Arrancando Pycharm](#arrancando-pycharm)
+  * [Bajando nuestro proyecto de Github](#bajando-nuestro-proyecto-de-github)
+  * [Creando un programa desde cero](#creando-un-programa-desde-cero)
+  * [Ejecutando el programa](#ejecutando-el-programa)
+  * [Depurador: Ejecución paso a paso](#depurador-ejecuci%C3%B3n-paso-a-paso)
 
 # Introducción
 
