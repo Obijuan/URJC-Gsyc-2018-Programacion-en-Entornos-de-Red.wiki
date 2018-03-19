@@ -16,7 +16,7 @@ En los **laboratorios de Linux** de la URJC ya está instalado. Para arrancarlo 
 
 Si es la **primera vez** que lo arrancas y no tienes **ningún proyecto abierto**, nos aparecerá una ventana como esta:
 
-
+![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L8/pant-02.png)
 
 # OpenFDA
 
