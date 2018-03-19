@@ -24,7 +24,7 @@ Crearemos nuestro primer proyecto bajándolo de **github**
 
 ## Bajando nuestro proyecto de github
 
-Vamos a crear un proyecto bajándolo desde github. En la sesión anterior ya teniamos creado el repositorio PER2018 con algunos programas en python creados y subidos
+Vamos a crear un proyecto **bajándolo desde github**. En [la sesión anterior](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L7:-Github.-API-REST#nuestra-cuenta-en-github) ya teniamos creado el **epositorio PER2018** con algunos programas en python creados y subidos. Si no lo tienes creado, sigue las instrucciones de [la sesión anterior](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L7:-Github.-API-REST#nuestra-cuenta-en-github) para ello. Es **muy importante** que tengas tu cuenta creada en github, y que nos **mandes tu usuario** en el foro del Aula virtual de la asignatura
 
 
 # OpenFDA
