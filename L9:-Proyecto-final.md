@@ -21,3 +21,12 @@ Dentro de este repositorio deberá existir la carpeta **openfda-project** y el f
 El servidor se arrancará con el comando **python3 server.py**, y debe quedar a la escucha en el **puerto 8000**
 
 **NOTA**: Es muy importante seguir **al pie de la letra** estas instrucciones, ya que la corrección de las prácticas se hará automáticamente con un script
+
+## API del servidor web a implementar
+
+El servidor web debe ofrecer la siguiente API:
+
+* **searchDrug?active_ingredient=<name\>**. Busca todos los fármacos que tienen como **ingrediente activo** el compuesto indicado en <name\>u
+* **searchCompany?company=<company_name>**. Busca todas las empresas cuyo nombre (<company_name\>) está incluido en el campo **openfda.manufacter_name**
+* **ListDrugs**. Devuelve un listado de fármacos devueltos por OpenFDA
+* **ListCompanies**. Obtiene un listado con los nombres de las empresas que están en el campo openfda.manufacturer_name en los fármacos devueltos por OpenFDA. Si este campo no existiese,  debérá aparecer la cadena "Desconocida"
