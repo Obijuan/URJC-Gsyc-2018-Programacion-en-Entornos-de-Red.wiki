@@ -40,6 +40,8 @@ El **servidor web** debe ofrecer la siguiente **API**:
 | **ListDrugs** | Devuelve un **listado de fármacos** devueltos por OpenFDA |
 | **ListCompanies** | Obtiene un **listado** con los nombres de las **empresas** que están en el campo **openfda.manufacturer_name** en los fármacos devueltos por OpenFDA. Si este campo no existiese,  debérá aparecer la cadena "Desconocida" |
 
+La respuesta al invocar a todos estos **puntos de entrada** debe ser un **listado en HTML** (con los tags <ul></ul>) con los resultados
+
 ## Test automáticos
 
 Los **test** que usaremos para **corregir las prácticas** estarán disponibles también para los estudiantes. De estae forma, al hacer el proyecto final, podréis comprobar si está todo bien, o hay algún problema. Estos test se proporcionarán más adelante
