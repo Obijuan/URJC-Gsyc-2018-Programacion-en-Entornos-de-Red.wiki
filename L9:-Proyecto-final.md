@@ -12,5 +12,8 @@ https://api.fda.gov/drug/label.json
 
 El proyecto se entregará dentro del repositorio **openfda** en la cuenta de **Github** que cada estudiante ya se ha creado
 
+```
 https://github.com/<github-login>/openfda
+```
 
+Dentro de este repositorio deberá existir la carpeta **openfda-project** y el fichero **server.py**, que será con el que se arranque el servidor web.  Se pueden añadir todas los ficheros adicionales que se consideren oportunos. Pero es **indispensable** que al menos exista server.py
