@@ -4,7 +4,8 @@
 
 ## Contenido
 
-* [Descripción]()
+* [Descripción](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/wiki/L9:-Proyecto-final#descripci%C3%B3n)
+* [Estructura del proyecto]()
 
 ## Descripción
 
