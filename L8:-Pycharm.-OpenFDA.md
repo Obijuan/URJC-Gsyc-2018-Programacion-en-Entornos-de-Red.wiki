@@ -165,6 +165,6 @@ Para el **proyecto final de la asignatura**, haremos un programa que obtenga inf
 
 1. Crear el directorio openfda-3 dentro del proyecto openfda
 2. Crear un servidor web que responda a todas las peticiones del cliente enviando 10 medicamentos obtenidos de la API OpenFDA drugs labelling, y se las envíe al cliente web
-3. La respuesta debe ser un fichero HTML con el tag <ol> y los nombres de los 10 medicamentos
+3. La respuesta debe ser un fichero HTML con el tag <ol\> y los nombres de los 10 medicamentos
 4. Una vez terminado, súbelo a github desde pycharm
 5. Comprueba que todas las prácticas las has subido correctamente a github. Deben estar en repositorio github: **https://github.com/<username>/openfda**
