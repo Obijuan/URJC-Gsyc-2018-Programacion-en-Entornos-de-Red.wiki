@@ -24,7 +24,7 @@ El servidor se arrancará con el comando **python3 server.py**, y debe quedar a 
 
 ## API del servidor web a implementar
 
-El servidor web debe ofrecer la siguiente API:
+El **servidor web** debe ofrecer la siguiente **API**:
 
 * **searchDrug?active_ingredient=<name\>**. Busca todos los fármacos que tienen como **ingrediente activo** el compuesto indicado en <name\>u
 * **searchCompany?company=<company_name>**. Busca todas las empresas cuyo nombre (<company_name\>) está incluido en el campo **openfda.manufacter_name**
