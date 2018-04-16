@@ -39,8 +39,9 @@ El **servidor web** debe ofrecer la siguiente **API**:
 | **searchCompany?company=<company_name>** | Busca todas las empresas cuyo nombre (<company_name\>) está incluido en el campo **openfda.manufacter_name** |
 | **ListDrugs** | Devuelve un **listado de fármacos** devueltos por OpenFDA |
 | **ListCompanies** | Obtiene un **listado** con los nombres de las **empresas** que están en el campo **openfda.manufacturer_name** en los fármacos devueltos por OpenFDA. Si este campo no existiese,  debérá aparecer la cadena "Desconocida" |
+|  **/**     |  Entrada índice. El servidor devolverá una página HTML con formularios para acceder directamente a cada uno de los puntos de entrada anteriores, puediendo especificarse los diferentes parámetros de cada uno |
 
-La respuesta al invocar a todos estos **puntos de entrada** debe ser un **listado en HTML** (etiquetas **<ul\>** y **<\/ul\>**) con los resultados
+La respuesta al invocar a los **puntos de entrada** que consultan la base de datos debe ser un ser un **listado en HTML** (etiquetas **<ul\>** y **<\/ul\>**) con los resultados de dicha consulta
 
 ## Test automáticos
 
