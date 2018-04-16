@@ -46,3 +46,12 @@ La respuesta al invocar a los **puntos de entrada** que consultan la base de dat
 ## Test automáticos
 
 Los **test** que usaremos para **corregir las prácticas** estarán disponibles también para los estudiantes. De estae forma, al hacer el proyecto final, podréis comprobar si está todo bien, o hay algún problema. Estos test se proporcionarán más adelante
+
+## Información adicional
+
+Para no tener que estar cambiando el puerto donde escucha el servidor cada vez que cerramos, hay que añadir la siguiente línea:
+
+```python
+socketserver.TCPServer.allow_reuse_address = True
+
+```
