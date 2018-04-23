@@ -4,6 +4,8 @@
 * [Extensión I: Límites en los listados y advertencias de los medicamentos](#extensi%C3%B3n-i-l%C3%ADmites-en-los-listados-y-advertencias-de-los-medicamentos)
 * [Extensión II: Implementar el error 404: recurso no encontrado](#extensi%C3%B3n-ii-implementar-error-404-recurso-no-encontrado)
 * [Extensión III: Refactorizar usando clases](#extensi%C3%B3n-iii-refactorizar-usando-clases)
+* [Extensión IV: Redirección y autenticación](#extensi%C3%B3n-iv-redirecci%C3%B3n-y-autenticaci%C3%B3n
+)
 
 # Introducción
 
@@ -47,5 +49,4 @@ En esta extensión se añadirán 2 nuevas URLs a nuestro servidor:
 * **http://localhost:8000/secret** : Es una URL de acceso restringido. Al intentar acceder a ella nos devolverá el código 401 (Unauthorized) y la informción pertinente con la cabecera WWW-Authenticate. Tendréis que leer información sobre el protocolo HTTP para saber qué valores poner. Una vez que se conoce la información, la implementación se hace con pocas líneas de código
 
 * **http://localhost:8000/redirect** : El servidor web deberá devolver el código 302 (redirect) y redirigir al cliente hacia la página principal (/) usando la cabecera adecuada. Igual que el anterior, deberéis buscar información sobre HTTP, y encontrar los valores de las cabeceras
-
 
