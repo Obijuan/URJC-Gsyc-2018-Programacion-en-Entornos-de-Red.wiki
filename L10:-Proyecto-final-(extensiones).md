@@ -22,5 +22,13 @@ Crear un **nuevo recurso** en el servidor, llamado **listWarnings**, que nos per
 
 Este nuevo listado estará disponible en el formulario del servidor, y también tendrá su propio parámetro limit
 
-# Extensión II: 
+# Extensión II: Implementar error 404: recurso no encontrado
 
+En esta extensión se implementará un **control de errores básico**. Si el recurso solicitado no se encuentra en el servidor (la página), debe enviar un mensaje de error, con el **código 404** y la descripción de la causa del problema.
+
+Ejemplo típico: hemos introducido un error en el nombre del recurso:  localhost:8000/listWarneings  
+Nos deberá aparecer una página de error indicando que el recurso no existe
+
+
+
+ 
