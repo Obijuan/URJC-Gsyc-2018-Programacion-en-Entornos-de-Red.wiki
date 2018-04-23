@@ -1,1 +1,22 @@
-TODO
+# Introducción
+
+El **proyecto básico** es muy **limitado** todavía. Propondremos una serie de **extensiones** para mejorarlo, así como un **programa de test** para probar el proyecto básico y sus extensiones. Para aprobar la asignatura, **es obligatorio hacer el proyecto básico**, con la que se alcanzaría una nota de **5.0** (en esta parte) si funciona correctamente.  Las extensiones permiten optar a más puntuación en esta parte práctica
+
+# Extensión I: Límites (limit) en los listados y advertencias (warnings) de los medicamentos 
+
+## Listados multi-medicamentos
+
+Por defecto, cuando se hacen consultas a Openfda se devuelve sólo un medicamente de respuesta. Añadiendo el parámetro **limit**, podemos solicitar que nos envíe los que le indiquemos
+
+Para cada una de las 4 operaciones que podemos realizar desde el **formulario** de nuestro servidor (server.py), añadiremos el parámetro **limit**
+
+Con este parámetro, podemos por ejemplo listar 10 medicamentos, o 20 empresas fabricantes, o buscar los 30 elementos que tengan un determinado principio activo
+
+## Obtener las advertencias
+
+Crear un **nuevo recurso** en el servidor, llamado **listWarnings**, que nos permita obtener un listado de las advertencias de los fármacos. Tendréis que localizar qué campo es el que contiene esta información.
+
+Este nuevo listado estará disponible en el formulario del servidor, y también tendrá su propio parámetro limit
+
+# Extensión II: 
+
