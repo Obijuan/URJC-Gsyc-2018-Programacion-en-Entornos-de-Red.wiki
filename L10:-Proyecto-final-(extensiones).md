@@ -83,4 +83,15 @@ Este servidor deverá ofrecer la siguiente API:
 
 La respuesta debe ser un **listado en HTML** (<ul></ul>) con las canciones. Se debe incluir al menos el **título de la canción**. Será muy valorado si además se muestra la imagen de la canción, disponible también a través de la API
 
+# Comprobación automática de tests
+
+Para pasar las pruebas al proyecto final y las extensiones, bajar el siguiente fichero:
+
+[test_openfda.py](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L10/test_openfda.py)
+
+Se debe colocar en el mismo directorio donde tenemos el fichero server.py. Al ejecutarlo, lanzará nuestro servidor y realizará una serie de test
+
+
+
+
 
