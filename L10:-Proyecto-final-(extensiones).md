@@ -7,6 +7,7 @@
 * [Extensión IV: Redirección y autenticación](#extensi%C3%B3n-iv-redirecci%C3%B3n-y-autenticaci%C3%B3n
 )
 * [Proyecto final extra: Buscador de canciones de artístas](#proyecto-final-extra-buscador-de-canciones-de-artistas)
+* [Comprobación automática](#comprobaci%C3%B3n-autom%C3%A1tica-de-tests)
 
 # Introducción
 
@@ -85,7 +86,7 @@ Este servidor deverá ofrecer la siguiente API:
 
 La respuesta debe ser un **listado en HTML** (<ul></ul>) con las canciones. Se debe incluir al menos el **título de la canción**. Será muy valorado si además se muestra la imagen de la canción, disponible también a través de la API
 
-# Comprobación automática de tests
+# Tests de comprobación automática
 
 Para pasar las pruebas al proyecto final y las extensiones, bajar el siguiente fichero:
 
