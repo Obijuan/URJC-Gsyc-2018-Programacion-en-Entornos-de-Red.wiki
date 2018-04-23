@@ -3,6 +3,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Extensión I: Límites en los listados y advertencias de los medicamentos](#extensi%C3%B3n-i-l%C3%ADmites-en-los-listados-y-advertencias-de-los-medicamentos)
 * [Extensión II: Implementar el error 404: recurso no encontrado](#extensi%C3%B3n-ii-implementar-error-404-recurso-no-encontrado)
+* [Extensión III: Refactorizar usando clases](#extensi%C3%B3n-iii-refactorizar-usando-clases)
 
 # Introducción
 
