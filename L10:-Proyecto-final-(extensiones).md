@@ -6,6 +6,7 @@
 * [Extensión III: Refactorizar usando clases](#extensi%C3%B3n-iii-refactorizar-usando-clases)
 * [Extensión IV: Redirección y autenticación](#extensi%C3%B3n-iv-redirecci%C3%B3n-y-autenticaci%C3%B3n
 )
+* [Proyecto final extra: Buscador de canciones de artístas](#proyecto-final-extra-buscador-de-canciones-de-artistas)
 
 # Introducción
 
