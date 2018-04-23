@@ -10,7 +10,9 @@
 
 # Introducción
 
-El **proyecto básico** es muy **limitado** todavía. Propondremos una serie de **extensiones** para mejorarlo, así como un **programa de test** para probar el proyecto básico y sus extensiones. Para aprobar la asignatura, **es obligatorio hacer el proyecto básico**, con la que se alcanzaría una nota de **5.0** (en esta parte) si funciona correctamente.  Las extensiones son opcionales, y permiten optar a más puntuación en esta parte práctica. Por último, hay un proyecto final extra, también optativo, para los que quieran optar a la máxima nota. 
+El **proyecto básico** es muy **limitado** todavía. Propondremos una serie de **extensiones** para mejorarlo, así como un **programa de test** para probar el proyecto básico y sus extensiones. Para aprobar la asignatura, **es obligatorio hacer el proyecto básico**, con la que se alcanzaría una nota de **5.0** (en esta parte) si funciona correctamente.  Las extensiones son opcionales, y permiten optar a más puntuación en esta parte práctica. Por último, hay un **proyecto final extra**, también optativo, para los que quieran optar a la **máxima nota**
+
+Estas práctias **NO son guiadas**. Es un proyecto real. El estudiante deberá buscar información, depurar el código, solucionar los problemas, etc. Para saber si tu práctica está funcionando correctamente, deberás usar el programa de test proporcionado. El aprender a usarlo, y el entender su funcionamiento es parte de la práctica
 
 # Extensión I: Límites en los listados y advertencias de los medicamentos 
 
