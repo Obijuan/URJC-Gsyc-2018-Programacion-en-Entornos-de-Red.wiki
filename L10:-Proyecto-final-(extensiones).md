@@ -50,3 +50,14 @@ En esta extensión se añadirán 2 nuevas URLs a nuestro servidor:
 
 * **http://localhost:8000/redirect** : El servidor web deberá devolver el código 302 (redirect) y redirigir al cliente hacia la página principal (/) usando la cabecera adecuada. Igual que el anterior, deberéis buscar información sobre HTTP, y encontrar los valores de las cabeceras
 
+# Proyecto final extra: Buscador de canciones de artistas
+
+Este es el proyecto al que se puede optar para conseguir la máxima nota. 
+
+Se desarrollará una aplicación para buscar las **canciones** de los artistas usando la **API Genius**:
+
+**https://docs.genius.com/**
+
+Esta API requiere de **autentificación** para poder usarse, por lo que es neccesario abrirse una cuenta en https://genius.com y obtener un **token** de autenticación de https://genius.com/api-clients. Este token se debe incluir en **todas las solicitudes** a la API de Genius
+
+
