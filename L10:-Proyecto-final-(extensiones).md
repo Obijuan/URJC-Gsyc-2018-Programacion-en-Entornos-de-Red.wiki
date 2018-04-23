@@ -2,7 +2,7 @@
 
 El **proyecto básico** es muy **limitado** todavía. Propondremos una serie de **extensiones** para mejorarlo, así como un **programa de test** para probar el proyecto básico y sus extensiones. Para aprobar la asignatura, **es obligatorio hacer el proyecto básico**, con la que se alcanzaría una nota de **5.0** (en esta parte) si funciona correctamente.  Las extensiones permiten optar a más puntuación en esta parte práctica
 
-# Extensión I: Límites (limit) en los listados y advertencias (warnings) de los medicamentos 
+# Extensión I: Límites en los listados y advertencias de los medicamentos 
 
 ## Listados multi-medicamentos
 
