@@ -61,4 +61,26 @@ Se desarrollará una aplicación para buscar las **canciones** de los artistas u
 
 Esta API requiere de **autentificación** para poder usarse, por lo que es neccesario abrirse una cuenta en https://genius.com y obtener un **token** de autenticación de https://genius.com/api-clients. Este token se debe incluir en **todas las solicitudes** a la API de Genius
 
+## Directorios y carpetas
+
+Se debe crear un repositorio en Github llamado **genius** y crear un proyecto nuevo en pycharm
+
+**https://github.com/<github-login>/genius**
+
+En este respositorio se creará un directorio con el nombre **artist-songs** y dentro de él el fichero server.py con la implementación de nuestro servidor
+
+El servidor se ejecuta con:
+
+**python3 server.py <api-token>**
+
+y arranca un servidor web en el puerto 8000. Usará el token proporcionado para todas las llamadas a la API. Usar **sys.argv** para leer el argumento
+
+## API del servidor web
+
+Este servidor deverá ofrecer la siguiente API:
+
+* **searchSongs?artist=<name>**
+
+La respuesta debe ser un **listado en HTML** (<ul></ul>) con las canciones. Se debe incluir al menos el **título de la canción**. Será muy valorado si además se muestra la imagen de la canción, disponible también a través de la API
+
 
