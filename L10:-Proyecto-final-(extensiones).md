@@ -7,7 +7,7 @@
 * [Extensión IV: Redirección y autenticación](#extensi%C3%B3n-iv-redirecci%C3%B3n-y-autenticaci%C3%B3n
 )
 * [Proyecto final extra: Buscador de canciones de artístas](#proyecto-final-extra-buscador-de-canciones-de-artistas)
-* [Comprobación automática](#comprobaci%C3%B3n-autom%C3%A1tica-de-tests)
+* [Test de comprobación automática](#tests-de-comprobaci%C3%B3n-autom%C3%A1tica)
 
 # Introducción
 
