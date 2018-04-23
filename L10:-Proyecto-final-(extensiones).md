@@ -31,6 +31,11 @@ En esta extensión se implementará un **control de errores básico**. Si el rec
 Ejemplo típico: hemos introducido un error en el nombre del recurso:  localhost:8000/listWarneings  
 Nos deberá aparecer una página de error indicando que el recurso no existe
 
+# Extensión III: Refactorizar usando clases
 
+El objetivo de esta extensión es **refactorizar** el código usando **clases**, para mejorar la reutilización y el mantenimiento. Se deben crear estas **tres nuevas clases**:
 
- 
+1. **OpenFDAClient**: Incluye la lógica para comunicarse con la API de OpenFDA
+2. **OpenFDAParser**: Lógica para obtener los datos de los medicamentos
+3. **OpenFDAHTML**: Generación del HTML para la visualización de la información
+
