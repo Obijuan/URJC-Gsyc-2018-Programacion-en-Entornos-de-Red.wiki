@@ -1,2 +1,13 @@
-Welcome to the URJC-Gsyc-2018-Programacion-en-Entornos-de-Red wiki!
+# Programación en entornos de red
+
+* **Asignatura**: Programación en entornos de red
+* **Grado**: Ingeniería biomédica
+* **Curso**: primero
+* Universidad Rey Juan Carlos
+* Campus de Fuenlabrada
+* **Profesores**: Agustín Santos y Juan González
+
+## Introducción
+
+En esta wiki se recogen todas las sesiones impartidas en la asignatura de Programación en entornos de RED de primer curso del grado en ingeniería biomédica
 
