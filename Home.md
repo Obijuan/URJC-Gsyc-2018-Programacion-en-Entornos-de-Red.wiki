@@ -1,8 +1,8 @@
 # Programación en entornos de red. Laboratorio
 
 * **Asignatura**: Programación en entornos de red
-* **Grado**: Ingeniería biomédica
-* **Curso**: primero
+* **Grado**: Ingeniería biomédica. Primer curso
+* **Curso**: 2017/2018
 * Universidad Rey Juan Carlos
 * Campus de Fuenlabrada
 * **Profesores**: Agustín Santos y Juan González
